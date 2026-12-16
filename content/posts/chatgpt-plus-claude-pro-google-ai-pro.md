@@ -1,0 +1,73 @@
+---
+title: "ChatGPT Plus vs Claude Pro vs Google AI Pro: what $20 a month buys in December 2026"
+description: The three mainstream $20 AI subscriptions compared on price, model access, context window and the extras each bundles — from the vendors' own pricing pages.
+slug: chatgpt-plus-claude-pro-google-ai-pro
+date: 2026-12-15
+tags: ai tools, subscriptions, comparison
+---
+
+Three companies now sell the same promise at almost the same price: $20 a month for the good version of their assistant. ChatGPT Plus is $20, Claude Pro is $20, Google AI Pro is $19.99. The tiers look interchangeable until you read the plan tables, at which point they turn out to be aimed at quite different people.
+
+Everything below is taken from the three vendors' own pricing pages on **17 December 2026**, in US dollars, before tax. Local prices differ and are usually shown with VAT included in the EU and UK.
+
+## The comparison
+
+| | ChatGPT Plus | Claude Pro | Google AI Pro |
+| --- | --- | --- | --- |
+| Price | $20/month | $20/month, or $17/month on the annual plan ($200 billed up front) | $19.99/month |
+| Cheaper paid tier below it | Go, $8/month | none | AI Plus, $4.99/month |
+| Top model reachable on this tier | GPT-6.3 Astra (with 6.2, 6.1 and 6 families) | Opus, and Fable through usage credits | Gemini 4 Neon |
+| Context window | 54K for the instant model, 256K for reasoning models | Up to 1M, varying by model | 1M tokens |
+| The flagship feature of the tier | Agentic actions across apps and files, Codex on desktop, web and mobile, scheduled tasks, Sites | Claude Code, unlimited Projects, Research, Claude in Chrome and Microsoft 365 | Gemini inside Gmail, Docs, Sheets, Drive and Slides |
+| What is bundled beyond the assistant | Nothing external | Nothing external | 5TB storage, YouTube Premium Lite (select countries), Colab compute, $10/month Google Cloud credits |
+| Usage limit model | Expanded messages and uploads; limits apply | 1x limits every 5 hours and every week | Four times the usage of a non-AI Google plan |
+| Next tier up | Pro, from $100/month | Max, $100/month | AI Ultra, $99.99 or $199.99/month |
+| Ads on the tier | Not on Plus (the cheaper Go tier may include ads) | None | None |
+
+## What each $20 is actually buying
+
+### ChatGPT Plus — breadth and agents
+
+Plus is the tier where OpenAI stops selling "chats" and starts selling work being done for you. The plan list is unusually long: agentic actions across apps and files, Codex on desktop, web and mobile, expanded projects and scheduled tasks, Sites, an interactive chart and table feature, deep research with apps, and "Dots", a proactive assistant the company is still expanding.
+
+The trade-off is that Plus does not raise the context window above the cheaper Go tier: both are listed at 54K for the instant model and 256K for reasoning models. What Plus adds is model quality (GPT-6.3 Astra and the 6.2/6.1 families), not raw room to paste a book.
+
+**Suits:** someone who wants one subscription that can browse, run code, produce files and take multi-step actions, and who is not especially price-sensitive about the model itself.
+**Catch:** the feature list is a moving target, and several items carry "limits apply" without a published number.
+
+### Claude Pro — long documents, code, and the annual discount
+
+Claude Pro is the only one of the three with a real annual price: $17 a month if you pay $200 up front, a 15% saving. The tier unlocks Opus, adds Claude Code, unlimited Projects (Free is capped at 5), Research, Claude in Chrome, Microsoft 365 and Google Workspace integrations, and the Claude Design/Slides/Docs/Sheets surface.
+
+Its context window is stated as "up to 1M, varying by model" — the largest headline figure of the three, though which models get the full window matters more than the number.
+
+The unusual item is Fable, a new model that Pro customers reach through usage credits rather than as part of the flat fee; on Max it is included up to half the weekly limit.
+
+**Suits:** writers and analysts working with long sources, and developers who want Claude Code without paying $100.
+**Catch:** the 5-hour and weekly limit structure is the least forgiving of the three on a heavy day; Max exists precisely because Pro runs out.
+
+### Google AI Pro — the bundle is the product
+
+On pure assistant capability, AI Pro sits between its siblings. It brings Gemini 4 Neon, a 1M-token context, four times the usage of a non-AI Google plan, and Gemini woven into Gmail, Docs, Sheets, Drive, Slides and Meet.
+
+The reason many people should consider it anyway is what comes attached: 5TB of Google storage, YouTube Premium Lite on the individual plan in select countries, 200 Colab compute units a month, 1,000 Flow credits, and $10 a month in Google Cloud credits. If you already pay for 2TB of Google storage or YouTube Premium, the assistant is close to free on top — and if you do not, you are paying for a bundle you may not use.
+
+**Suits:** anyone already inside Google's ecosystem, especially with a photo library or a YouTube habit.
+**Catch:** the YouTube benefit depends on your country and is the individual Lite plan, not full Premium; the storage and the assistant lock you further into one account.
+
+## A one-minute decision
+
+- **You write or read very long documents, or you code in a terminal:** Claude Pro, and take the annual price if you are sure you will keep it for a year.
+- **You want the assistant to do things — schedule, browse, run code, produce a file — rather than just answer:** ChatGPT Plus.
+- **You already pay Google for storage or YouTube Premium:** Google AI Pro, because the bundle changes the arithmetic.
+- **You are not sure you need any of them:** start on a cheap tier. ChatGPT Go at $8 and Google AI Plus at $4.99 exist for exactly this, and Claude's free tier still gives you Sonnet and Haiku.
+
+## What we did not verify
+
+We have not run side-by-side benchmarks on any of these models, and we have not measured how quickly each tier's limits are reached in real work — the vendors publish "expanded" and "1x" rather than message counts, so no honest comparison of that exists from the outside. The model names, prices and plan contents above are as published on the dates cited; all three companies change them without much warning.
+
+## Sources
+
+- OpenAI, [ChatGPT pricing and plan comparison](https://openai.com/chatgpt/pricing/) — Free, Go $8, Plus $20, Pro from $100, model and context rows, checked 17 December 2026.
+- Anthropic, [Plans and pricing](https://www.anthropic.com/pricing) — Free, Pro $20 monthly / $17 on annual, Max $100, Ultra $200, Fable usage credits, checked 17 December 2026.
+- Google, [Google AI plans: Pro and Ultra](https://gemini.google/subscriptions/) — Free, AI Plus $4.99, AI Pro $19.99, AI Ultra $99.99/$199.99, bundled storage and YouTube benefit, checked 17 December 2026.

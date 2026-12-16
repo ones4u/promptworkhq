@@ -1,0 +1,29 @@
+{
+  "name": "PromptWork HQ",
+  "initials": "PW",
+  "title": "PromptWork HQ — AI tools and remote-work software, priced and compared",
+  "tagline": "What AI and productivity subscriptions actually cost, and which tier earns its keep.",
+  "description": "Comparisons of AI assistants, remote-work tools and productivity SaaS: current plan prices, usage limits and what each tier really includes, checked against the vendor's own pricing pages.",
+  "author": "PromptWork HQ",
+  "email": "frise4u@gmail.com",
+  "domain": "promptworkhq.com",
+  "logo_text": "PromptWork HQ",
+  "eyebrow": "Tools, priced honestly",
+  "headline": "AI and remote-work tools, compared by what you get for the money.",
+  "subheadline": "We keep the vendor's pricing page open, build the table, and say which plan fits a solo worker, a small team — or nobody.",
+  "footer_note": "PromptWork HQ is independent. We are not affiliated with the vendors we cover, and we say plainly when we have not used a tool ourselves.",
+  "disclosure_short": "Some links may be affiliate links. If you subscribe through one, we may earn a commission at no extra cost to you. See the affiliate disclosure.",
+  "colors": {
+    "accent": "#22346b",
+    "accent_2": "#c2571a",
+    "paper": "#ffffff",
+    "surface": "#f5f6fa",
+    "ink": "#161a24",
+    "muted": "#586074",
+    "line": "#e0e3ec"
+  },
+  "nav_pages": [
+    {"slug": "about", "label": "About"},
+    {"slug": "contact", "label": "Contact"}
+  ]
+}
