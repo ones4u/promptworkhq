@@ -29,7 +29,7 @@ A few notes on reading that table, because the vendors present it differently.
 
 **Beautiful.ai** lists Pro at **$14.50 a month billed annually**, and separately offers a **$45 monthly** option described as "everything in Pro plan (billed monthly)" for ad hoc projects. Team is **$40 per user a month billed annually** or **$50 monthly**, for 2 to 20 seats.
 
-**Canva** charges **$12 a month billed yearly ($144)** for Pro or **$18 month to month** — a 33% premium for paying monthly. Business is **$20.83 per person a month billed yearly ($250)** or **$25 monthly**. Pro is a single-user subscription; Business is the per-person team plan.
+**Canva** charges **$12 a month billed yearly ($144)** for Pro or **$18 month to month** — 50% more for paying monthly. Business is **$20.83 per person a month billed yearly ($250)** or **$25 monthly**. Pro is a single-user subscription; Business is the per-person team plan.
 
 ## What a five-person team actually pays
 
@@ -46,7 +46,7 @@ This is where the plans diverge most, because two of the three products are per-
 
 At monthly billing, Beautiful.ai Team for five becomes **$3,000 a year** — a **$600 premium** for not committing, which is the largest monthly-billing penalty in this comparison. Canva Pro for five at $18 a month is **$1,080 a year**, against $720 paid annually.
 
-Gamma is the cheapest way to put a deck-generating seat in front of five people ($540) and the second most expensive at the top end among the per-seat options. The spread between Gamma Plus and Gamma Ultra — **$108 against $1,080** — is ten times, for the same interface and the same export formats.
+Gamma is the cheapest way to put a deck-generating seat in front of five people ($540). It is also, at the Ultra tier, by far the most expensive option here: **$1,080 a seat, $5,400 for five** — ten times the Plus price for the same interface and the same export formats.
 
 ## What each one is selling
 

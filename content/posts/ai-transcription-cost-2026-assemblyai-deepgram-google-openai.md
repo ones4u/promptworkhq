@@ -6,7 +6,7 @@ date: 2026-12-18
 tags: ai tools, transcription, api pricing, speech to text
 ---
 
-Transcribing **100 hours of audio** — 6,000 minutes, roughly a year of weekly one-hour calls, or 200 half-hour interviews — costs **$15 on the cheapest published rate** and **$102 on the most expensive** among the four providers below. Same audio, same job, a 6.8× difference.
+Transcribing **100 hours of audio** — 6,000 minutes, roughly two years of weekly one-hour calls, or 200 half-hour interviews — costs **$15 on the cheapest published rate** and **$102 on the most expensive** among the four providers below. Same audio, same job, a 6.8× difference.
 
 That range is real and it comes from published list prices, not from a quote. What it does not tell you is which bill you will actually get, because the unit each provider charges in, the rounding it applies and the add-ons you need for a usable transcript all change the total. This is the arithmetic, with every rate taken from the providers' own pricing pages on **18 December 2026**.
 
@@ -41,7 +41,7 @@ Two things jump out. **AssemblyAI prices in hours, Deepgram and Google in minute
 | Google STT v2, standard | 6,000 × $0.016 | **$96.00** |
 | OpenAI gpt-live-transcribe | 6,000 × $0.017 | **$102.00** |
 
-The add-ons are not trivial at the low end. On AssemblyAI, **speaker diarization adds $0.02 an hour and keyterm prompting another $0.05** — on Universal-2 that is a 47% increase over the base rate; on the more expensive STT-3.7 model it is a 33% increase. On Deepgram, **diarization is $0.0020 a minute**, which is 42% of the Nova-3 base rate. If your use case is interviews or meetings, price the version with speaker labels, because that is the version you will end up buying.
+The add-ons are not trivial at the low end. On AssemblyAI, **speaker diarization adds $0.02 an hour** — a 13% increase on Universal-2's $0.15 and a 10% increase on STT-3.7's $0.21 — and **keyterm prompting adds another $0.05 an hour on STT-3.7** only, which together with diarization is a 33% increase on that model. On Deepgram, **diarization is $0.0020 a minute**, which is 42% of the Nova-3 base rate. If your use case is interviews or meetings, price the version with speaker labels, because that is the version you will end up buying.
 
 ## The 1,000-hour bill
 
