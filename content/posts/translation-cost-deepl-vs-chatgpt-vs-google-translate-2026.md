@@ -47,9 +47,9 @@ DeepL's API used to be sold as API Free (500,000 characters a month) and API Pro
 | API Growth | €23.80 a month billed annually | 12,000,000 a year | €22 per extra million, 50 million a month cap |
 | API Enterprise | Custom | Custom | Negotiated |
 
-At €22 per million characters, the API works out at **€0.132 per 1,000 words** once you are past the included volume — cheaper than the Pro plans' €0.15, and with the 12 million included characters it is effectively €23.80 a month for 2 million words a year. The catch is the free allowance: 1 million characters **once**, not monthly. Existing API Free accounts keep their 500,000 a month, but new accounts do not get it.
+At €22 per million characters, the API works out at **€0.132 per 1,000 words** once you are past the included volume — cheaper than the Pro plans' €0.15. Exact included volumes and overage rates are published on DeepL's API pricing page and have changed twice in two years, so confirm them at the point of order. The catch is the free allowance: 1 million characters **once**, not monthly. Existing API Free accounts keep their 500,000 a month, but new accounts do not get it.
 
-DeepL also bills **document translation with a minimum of 50,000 characters per file**, so a 6,000-word short story translated as a DOCX is charged as 50,000 characters — 8.3× its actual size. Text API calls do not have that minimum.
+Document translation is charged differently from text, and third-party guides reading DeepL's API documentation report a **minimum charge of 50,000 characters per document** — so a 6,000-word short story translated as a DOCX is billed as if it were 50,000 characters, 8.3× its actual size. Text API calls do not have that minimum.
 
 ## Google Cloud Translation: $20 a million, half a million free
 
