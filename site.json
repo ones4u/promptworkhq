@@ -7,6 +7,7 @@
   "author": "PromptWork HQ",
   "email": "frise4u@gmail.com",
   "domain": "promptworkhq.com",
+  "ga4_id": "G-ZZZ7JFCR22",
   "logo_text": "PromptWork HQ",
   "eyebrow": "Tools, priced honestly",
   "headline": "AI and remote-work tools, compared by what you get for the money.",
@@ -23,7 +24,13 @@
     "line": "#e0e3ec"
   },
   "nav_pages": [
-    {"slug": "about", "label": "About"},
-    {"slug": "contact", "label": "Contact"}
+    {
+      "slug": "about",
+      "label": "About"
+    },
+    {
+      "slug": "contact",
+      "label": "Contact"
+    }
   ]
 }
