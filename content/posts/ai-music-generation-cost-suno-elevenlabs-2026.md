@@ -8,7 +8,7 @@ tags: AI tools, AI music, Suno, ElevenLabs, SaaS pricing
 
 AI music has two billing philosophies. **Suno** gives you a big pile of credits and then throttles how many finished songs you may take away: **20 downloads a month** on the $10 Pro plan, **60** on the $30 Premier plan. **ElevenLabs** ignores song counts entirely and charges by length — about **900 credits per minute** of generated music.
 
-Priced against a real workload, the two plans cross each other four times between ten and sixty songs a month. Below are their published plans, read on **18 December 2026**, and one derived number: what a three-minute track actually costs.
+Priced against a real workload, the cheaper plan changes hands three times between ten and sixty songs a month. Below are their published plans, read on **18 December 2026**, and one derived number: what a three-minute track actually costs.
 
 ## Suno: credits are generous, downloads are not
 
