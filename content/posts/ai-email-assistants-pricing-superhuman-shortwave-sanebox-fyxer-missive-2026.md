@@ -8,7 +8,7 @@ tags: AI email assistant, Superhuman, Shortwave, SaneBox, Fyxer, Missive, pricin
 
 The **AI email assistant** market in December 2026 splits into two shapes. **Superhuman Mail**, **Shortwave** and **Missive** are email clients with AI built in, priced per seat. **SaneBox** is a sorting layer that sits on top of whatever client you already use, priced per email account. **Fyxer** is an inbox, meeting and follow-up assistant that meters everything in credits.
 
-For one person, the entry price runs from **SaneBox Snack at $5.42 a month billed annually** (or **$9.49 billed monthly**) to **Superhuman Starter at $30 a month billed monthly** ($25 billed annually). The **$18 a month Shortwave Pro** plan is the cheapest full client of the three. For a five-person team the annual spread is just as wide: **Missive Starter at $840 a year** (5 × $14 × 12) against **Fyxer Team at $3,840 a year** (5 × $64 × 12).
+For one person, the entry price runs from **SaneBox Snack at $5.42 a month billed annually** (or **$9.49 billed monthly**) to **Superhuman Starter at $30 a month billed monthly** ($25 billed annually). The **$18 a month Shortwave Pro** and **Missive Starter** plans are the cheapest per-seat client entry prices; Missive's $14 annual rate is cheaper over a year. For a five-person team the annual spread is just as wide: **Missive Starter at $840 a year** (5 × $14 × 12) against **Fyxer Team at $3,840 a year** (5 × $64 × 12).
 
 Two things decide the real bill beyond the headline price: whether the vendor offers annual billing at all (Shortwave's page shows monthly prices only), and whether the plan meters usage (Fyxer's credits, Shortwave's daily AI quota). Every price and limit below was read from the vendors' own pricing pages on **19 December 2026**, with toggles switched to both monthly and annual views where the page offers them. Prices are in US dollars per user or per seat per month, before tax, unless stated.
 
@@ -126,7 +126,7 @@ Fyxer's FAQ gives a mixed example: 3,000 credits covers "5,000 sorted emails + 2
 
 Two cautions. First, the **"Unlimited credits, first 3 months"** line on Pro and Team is a **launch offer**, so a team budgeting from its first-quarter experience should assume the 3,000 or 6,000-credit allowance after that. Second, when credits run out the page says **"sorting pauses first, recording continues"** — so the inbox feature degrades before meeting notes do.
 
-While your Fyxer credits cover it, the live chat is $49 a month for Pro. Team adds shared spaces, shared company context and team reporting; the plan table also shows email, meeting and chat features across Pro and Team, with the shared/pooled credit difference being the main structural change.
+Pro is the solo-workflow tier: replies drafted in your tone, automatic email labelling, meeting notes and follow-ups, and 3 shared spaces per seat. Team adds unlimited shared spaces, clear owners for every follow-up, a shared company context profile and team reporting.
 
 ## Missive: $18 to $45 monthly, $14 to $36 yearly
 

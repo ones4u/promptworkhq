@@ -50,7 +50,7 @@ From Bria's API price list (image editing):
 | Video Background Removal | $0.04 per second |
 | Streaming Video Background Removal | $0.0225 per second |
 
-Bria is the only provider here with a flat per-image rate and no monthly plan to size. Its rate is the lowest of the published per-image prices: $18 per 1,000, $180 per 10,000 and $1,800 per 100,000, all at $0.018. A product cutout with a shadow — Background Removal $0.018 + Product Shadow $0.018 — comes to **$0.036 an image**, or **$36 per 1,000**.
+Bria is one of two providers here — with Leonardo — that sell without a monthly plan to size, and its $0.018 is the lowest published per-image rate of the set: $18 per 1,000, $180 per 10,000 and $1,800 per 100,000. A product cutout with a shadow — Background Removal $0.018 + Product Shadow $0.018 — comes to **$0.036 an image**, or **$36 per 1,000**.
 
 One note on the free tier: Bria's page says the Free trial gives 100 free API calls/generations and full access to the platform. For comparison, its Pay-as-you-go page also notes capped standard indemnification, whereas unlimited IP indemnification is an Enterprise feature.
 
