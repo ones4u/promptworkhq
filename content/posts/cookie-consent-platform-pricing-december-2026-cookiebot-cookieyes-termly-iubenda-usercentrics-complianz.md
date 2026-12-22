@@ -141,7 +141,7 @@ Usercentrics is the outlier for multi-domain sites: €50 covers **10 domains** 
 | **Termly Pro+** | Unlimited banner views | **$15** (billed yearly) / $20 monthly |
 | **Cookiebot Medium** | No traffic cap, priced by subpages | **$38.70** / $43 monthly |
 | **CookieYes Ultimate** | Unlimited pageviews | **$55** (Pro would be $25 + 200,000 × $0.30/1,000 = $85) |
-| **iubenda Advanced** | $24.99 + ~450 × €0.05 overage (about €22.50) | **≈ €47 / $54** — cheaper than Ultimate at $99.99 |
+| **iubenda Advanced** | €19.99 + ~450 × €0.05 overage = about €42.50 on the euro list (about $51 on the dollar list) | **≈ €42.50 / $51** — cheaper than Ultimate at €79.99 / $99.99 |
 | **Usercentrics** | Corporate (over 1 million sessions → custom; at 250,000 sessions above Business) | Quote |
 
 ## What to check before you pick
@@ -149,7 +149,7 @@ Usercentrics is the outlier for multi-domain sites: €50 covers **10 domains** 
 1. **Read the unit.** Pageviews (CookieYes, iubenda), banner views (Termly), sessions (Usercentrics) and subpages (Cookiebot) are not interchangeable. A site with 50,000 sessions can easily serve 100,000–150,000 pageviews.
 2. **Count subdomains as separate sites.** Cookiebot bills each domain and subdomain separately; CookieYes and iubenda also charge per domain.
 3. **Check whether the plan removes branding.** CookieYes removes its brand only on Ultimate ($55); Termly only on Pro+ ($15–$20); iubenda only on Ultimate.
-4. **Google Consent Mode v2 and IAB TCF.** CookieYes (Pro+), Termly (Pro+), iubenda (Advanced+), Usercentrics (Pro+) and Complianz all list Google Consent Mode v2 and IAB TCF support (terminology varies: Termly lists IAB TCF 2.3, CookieYes and Complianz list IAB TCF v2.4, Usercentrics Pro lists IAB TCF v2.4). If you run Google ads in the EEA or UK, this is the feature that matters.
+4. **Google Consent Mode v2 and IAB TCF.** Cookiebot, CookieYes (Pro+), Termly (Pro+), Usercentrics (Pro+) and Complianz all list Google Consent Mode support on their pricing pages, and CookieYes, Termly (IAB TCF 2.3), Complianz and Usercentrics (IAB TCF v2.4) list IAB TCF as well. iubenda's pricing page describes its consent banner, geo-targeting and consent recovery, but does not name IAB TCF or Google Consent Mode on the page we read. If you run Google ads in the EEA or UK, this is the feature that matters.
 5. **Watch auto-upgrades.** Usercentrics upgrades plans automatically when you exceed the session limit; Cookiebot upgrades you to Small the moment you add a second domain.
 
 ## Sources
