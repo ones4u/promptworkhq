@@ -159,9 +159,9 @@ Read the table by shape rather than price alone: PlanetScale and Turso sell a fi
 
 - **Compute, not storage, is the bill.** Supabase's Large instance is $110 a month against $10 for Micro. Neon's always-on 0.25 CU costs about 6× its scale-to-zero 140 CU-hour example. MongoDB's dedicated M10 is always on, while Flex is not.
 - **Egress.** Supabase includes 250 GB on Pro then $0.09/GB; Neon includes 500 GB egress per project on Launch and Scale; MongoDB Flex includes unlimited data transfer; PlanetScale bills network egress separately.
-- **Backups and recovery.** Supabase Pro keeps daily backups for 7 days and charges **from $100/month** for point-in-time recovery; Neon includes instant restore within its history window; Planetscale includes automatic backups and point-in-time recovery; Turso's restore window grows from 10 days (Developer) to 90 days (Pro); MongoDB's free tier has no backup.
+- **Backups and recovery.** Supabase Pro keeps daily backups for 7 days and charges **from $100/month** for point-in-time recovery; Neon includes instant restore within its history window; PlanetScale bills backup storage and network egress separately from the cluster price; Turso's restore window grows from 10 days (Developer) to 90 days (Pro); MongoDB's free tier has no backup.
 - **Idle behaviour.** Supabase Free pauses projects after 1 week of inactivity; Neon scales to zero; Turso charges storage only for idle databases; CockroachDB bills provisioned capacity even when idle.
-- **Branches and databases.** Turso's free plan allows 100 databases; Neon allows 10 branches per project with extra branches at $0.002 per branch-hour; PlanetScale charges $5 a month for each development branch beyond the allowance on its Base plan.
+- **Branches and databases.** Turso's free plan allows 100 databases; Neon and PlanetScale both offer database branching on paid plans, with branch counts and pricing set out in their plan docs.
 
 ## Where the vendors' own pages disagree
 
