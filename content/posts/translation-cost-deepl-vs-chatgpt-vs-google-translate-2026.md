@@ -2,6 +2,7 @@
 title: "DeepL vs ChatGPT vs Google Translate: what 1 million words of translation costs in December 2026"
 description: DeepL's plans are priced in characters, Google's API in characters, OpenAI's in tokens, and Google Translate's consumer tool in nothing at all. Converted to the same unit, with a 90,000-word book translated into three languages as the worked example.
 slug: translation-cost-deepl-vs-chatgpt-vs-google-translate-2026
+seo_desc: "DeepL, ChatGPT and Google Translate: what 1 million words of translation costs in December 2026, with a 90,000-word book worked out."
 date: 2026-12-17
 tags: translation, ai tools, pricing
 ---
