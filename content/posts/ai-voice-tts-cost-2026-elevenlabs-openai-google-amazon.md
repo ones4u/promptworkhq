@@ -1,6 +1,8 @@
 ---
 title: "AI voice in December 2026: ElevenLabs at $18 per 100,000 characters and the OpenAI TTS shutdown on 6 January"
 description: ElevenLabs, Google Cloud, Amazon Polly and OpenAI priced per character, per minute and per finished hour — plus why OpenAI's speech endpoint disappears on 6 January 2027 and what its replacement actually is.
+seo_title: "AI voice pricing 2026: ElevenLabs $18 per 100,000 chars"
+seo_desc: "ElevenLabs, Google Cloud, Amazon Polly and OpenAI voice priced per character, per minute and per hour — and OpenAI's TTS shutdown on 6 January 2027."
 slug: ai-voice-tts-cost-2026-elevenlabs-openai-google-amazon
 date: 2026-12-17
 tags: AI tools, voice, SaaS pricing

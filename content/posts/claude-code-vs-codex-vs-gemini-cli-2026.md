@@ -1,6 +1,8 @@
 ---
 title: "Claude Code vs OpenAI Codex vs Gemini CLI: what each AI coding agent costs in December 2026"
 description: Three agentic coding tools, three very different ways of charging for them. The subscription ladders, the published usage limits, the per-token API rates, and a worked monthly bill for the same workload on each.
+seo_title: "Claude Code vs Codex vs Gemini CLI: December 2026 costs"
+seo_desc: "Claude Code, OpenAI Codex and Gemini CLI compared: subscription ladders, usage limits, per-token API rates and a worked monthly bill for one workload."
 slug: claude-code-vs-codex-vs-gemini-cli-2026
 date: 2026-12-17
 tags: ai coding, developer tools, pricing

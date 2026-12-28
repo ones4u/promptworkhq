@@ -1,6 +1,8 @@
 ---
 title: "ChatGPT Plus vs Claude Pro vs Google AI Pro: what $20 a month buys in December 2026"
 description: The three mainstream $20 AI subscriptions compared on price, model access, context window and the extras each bundles — from the vendors' own pricing pages.
+seo_title: "ChatGPT Plus vs Claude Pro vs Google AI Pro: $20 in 2026"
+seo_desc: "What $20 a month buys in December 2026: ChatGPT Plus, Claude Pro and Google AI Pro compared on price, models, context window and bundled extras."
 slug: chatgpt-plus-claude-pro-google-ai-pro
 date: 2026-12-15
 tags: ai tools, subscriptions, comparison

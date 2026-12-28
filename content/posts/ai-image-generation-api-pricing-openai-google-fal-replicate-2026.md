@@ -1,6 +1,8 @@
 ---
 title: "AI image generation APIs in December 2026: what 1,000 images cost on OpenAI GPT-Image 2.6, Google Nano Banana, fal and Replicate"
 description: "AI image APIs are sold three different ways: by token (OpenAI, Google), by image (fal) and by model or GPU time (Replicate). For one square 1K image in December 2026 the cheapest rate is $0.003 on FLUX.1 schnell and the top of the standard 1K list is about $0.211 on OpenAI GPT-Image 2.6 at max quality. OpenAI GPT-Image 2.6 costs about $0.025 at low quality and $0.053 at high, Google's Nano Banana 3, Nano Banana 2.1 and Nano Banana 2 Lite all cost $0.0336, and fal's FLUX 3.1 Image costs $0.03. Here is what 1,000 and 10,000 images cost across all four providers."
+seo_title: "AI image API pricing 2026: $0.003 to $0.21 per 1K image"
+seo_desc: "What 1,000 images cost on OpenAI GPT-Image 2.6, Google Nano Banana, fal and Replicate: $0.003 on FLUX.1 schnell to about $0.211 on GPT-Image 2.6."
 slug: ai-image-generation-api-pricing-openai-google-fal-replicate-2026
 date: 2026-12-19
 tags: AI tools, image generation, API pricing, OpenAI, Google, fal, Replicate

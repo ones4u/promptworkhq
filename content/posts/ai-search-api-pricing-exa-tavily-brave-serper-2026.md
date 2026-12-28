@@ -1,6 +1,8 @@
 ---
 title: "AI search APIs in December 2026: Exa, Tavily, Brave and Serper — what 100,000 searches a month costs ($79 to $1,600)"
 description: "Four web-search APIs for AI agents sell the same query in four different units. On Exa's Developer plan a lite search is $4 per 1,000 requests ($400 for 100,000 a month), Tavily charges 1 credit for a basic search and 2 for advanced ($500 on Growth, $800 PAYG), Brave Search is $5 per 1,000 requests with $5 of free credit monthly ($495), and Serper sells prepaid packs from $50 per 50,000 queries with 6-month expiry ($79.17 a month at 100,000 a month). Plans, free allowances, credit costs and worked bills for 10,000 and 100,000 searches."
+seo_title: "AI search API pricing 2026: Exa, Tavily, Brave, Serper"
+seo_desc: "What 100,000 AI searches a month costs from $79 to $1,600 on Exa, Tavily, Brave Search and Serper — units, free credits and worked bills."
 slug: ai-search-api-pricing-exa-tavily-brave-serper-2026
 date: 2026-12-18
 tags: AI search, API pricing, exa, tavily, brave search, serper

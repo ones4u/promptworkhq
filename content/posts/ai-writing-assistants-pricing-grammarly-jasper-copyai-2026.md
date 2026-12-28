@@ -1,6 +1,8 @@
 ---
 title: "AI writing assistants in December 2026: Grammarly Pro from $12 a month, Jasper Pro $69 a seat and Copy.ai's 5-seat Chat plan $29 — what one writer or a small team pays"
 description: "Grammarly Pro is shown at $12 a month (its plan data lists $30 for one month, $60 for a quarter and $144 for a year). Jasper Pro is $69 a month per seat, or $59 a month billed yearly ($708 a year) — its 'Save ~20%' label is really 14.5%. Copy.ai's entry Chat plan is $29 a month or $24 a month billed yearly ($288 a year) and includes 5 seats, about $57.60 per seat a year. Here is what one writer, and a team of five, actually pays in each plan."
+seo_title: "AI writing tools 2026: Grammarly $12, Jasper $69 a seat"
+seo_desc: "Grammarly Pro from $12 a month, Jasper Pro $69 a seat, Copy.ai Chat $29 for 5 seats — what one writer and a team of five actually pay."
 slug: ai-writing-assistants-pricing-grammarly-jasper-copyai-2026
 date: 2026-12-19
 tags: AI writing, Grammarly, Jasper, Copy.ai, SaaS pricing

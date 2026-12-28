@@ -1,0 +1,49 @@
+# PromptWork HQ
+
+> Comparisons of AI assistants, SaaS and remote-work tools: current plan prices, usage limits and what each tier includes, checked at the vendor.
+
+PromptWork HQ publishes original English guides, each checked against official primary sources and marked with a checked date. Key figures are shown in comparison tables with source links. The site is independent and not legal, tax, immigration or financial advice.
+
+## Companion ebook (optional)
+
+- [The 2027 AI, API & SaaS Cost Optimization Playbook](https://payhip.com/b/K7WLZ) — $15 on Payhip: Our 244-page playbook: 35 chapters and 319 tables on what AI models, APIs, cloud and SaaS actually cost — LLM API token bills, infrastructure, observability, CI/CD, workflow automation, payment rails and three full monthly stack budgets (Solo $124.63, Startup $778.14, SMB $3,386.84) — checked against each vendor's own pricing pages in December 2026.
+- Every article on the site remains free to read.
+
+## Core topics
+
+December 2026, SaaS pricing, pricing, 2026, AI tools, subscriptions, micro-SaaS, ai tools, subscription pricing, developer tools
+
+## Key guides
+
+- [AI image API pricing 2026: $0.003 to $0.21 per 1K image](https://promptworkhq.com/blog/ai-image-generation-api-pricing-openai-google-fal-replicate-2026/): What 1,000 images cost on OpenAI GPT-Image 2.6, Google Nano Banana, fal and Replicate: $0.003 on FLUX.1 schnell to about $0.211 on GPT-Image 2.6.
+- [AI writing tools 2026: Grammarly $12, Jasper $69 a seat](https://promptworkhq.com/blog/ai-writing-assistants-pricing-grammarly-jasper-copyai-2026/): Grammarly Pro from $12 a month, Jasper Pro $69 a seat, Copy.ai Chat $29 for 5 seats — what one writer and a team of five actually pay.
+- [AI song cost 2026: Suno downloads vs ElevenLabs credits](https://promptworkhq.com/blog/ai-music-generation-cost-suno-elevenlabs-2026/): Suno meters AI music by credits plus a hard download cap; ElevenLabs by about 900 credits a minute. Costs at 10, 20, 40 and 60 songs a month.
+- [AI search API pricing 2026: Exa, Tavily, Brave, Serper](https://promptworkhq.com/blog/ai-search-api-pricing-exa-tavily-brave-serper-2026/): What 100,000 AI searches a month costs from $79 to $1,600 on Exa, Tavily, Brave Search and Serper — units, free credits and worked bills.
+- [1,000 AI images a month: Midjourney vs Firefly vs ChatGPT](https://promptworkhq.com/blog/ai-image-generation-cost-midjourney-firefly-chatgpt-2026/): What 1,000 AI images a month costs on Midjourney, Adobe Firefly and ChatGPT in December 2026: GPU hours, credits and bundled plans per image.
+- [AI video cost 2026: Veo, Runway and Kling per minute](https://promptworkhq.com/blog/ai-video-generation-cost-veo-runway-kling-2026/): With Sora gone, what Veo (Google Flow and Vertex), Runway credits and Kling charge per clip and per minute — and a 3-minute video with retakes.
+- [AI voice pricing 2026: ElevenLabs $18 per 100,000 chars](https://promptworkhq.com/blog/ai-voice-tts-cost-2026-elevenlabs-openai-google-amazon/): ElevenLabs, Google Cloud, Amazon Polly and OpenAI voice priced per character, per minute and per hour — and OpenAI's TTS shutdown on 6 January 2027.
+- [Claude Code vs Codex vs Gemini CLI: December 2026 costs](https://promptworkhq.com/blog/claude-code-vs-codex-vs-gemini-cli-2026/): Claude Code, OpenAI Codex and Gemini CLI compared: subscription ladders, usage limits, per-token API rates and a worked monthly bill for one workload.
+- [Cursor vs GitHub Copilot vs Windsurf: December 2026 prices](https://promptworkhq.com/blog/cursor-vs-github-copilot-vs-windsurf-2026/): Cursor is now Grok Build and Windsurf is Devin Desktop: December 2026 prices, included usage and limits for Grok Build, GitHub Copilot and Devin Desktop.
+- [ChatGPT Plus vs Claude Pro vs Google AI Pro: $20 in 2026](https://promptworkhq.com/blog/chatgpt-plus-claude-pro-google-ai-pro/): What $20 a month buys in December 2026: ChatGPT Plus, Claude Pro and Google AI Pro compared on price, models, context window and bundled extras.
+- [Parental control app pricing in December 2026](https://promptworkhq.com/blog/parental-control-apps-pricing-december-2026-qustodio-bark-aura-kids-net-nanny-google-family-link-apple-screen-time-microsoft-family-safety/): In December 2026 the paid parental control market splits into four bets: Qustodio.
+- [Team chat software pricing in December 2026](https://promptworkhq.com/blog/team-chat-software-pricing-december-2026-slack-microsoft-teams-google-chat-discord-pumble-zulip-mattermost/): Team chat is sold four ways in December 2026: per-seat chat.
+- [Our New 2027 Companion Ebook: The 2027 AI, API & SaaS Cost Optimization Playbook](https://promptworkhq.com/blog/ai-api-saas-cost-optimization-playbook-2027-ebook-announcement/): An announcement from the PromptWork HQ team: we have published our own 2027 companion book.
+- [Background job and durable workflow pricing in December 2026](https://promptworkhq.com/blog/background-job-durable-workflow-pricing-december-2026-inngest-trigger-dev-upstash-qstash-temporal-cloudflare-queues/): Five services run the same 'do this reliably later' job and bill it in five different units.
+- [Call tracking software pricing in December 2026](https://promptworkhq.com/blog/call-tracking-software-pricing-december-2026-callrail-calltrackingmetrics-ctm-whatconverts-invoca-per-month-usage-minutes/): Three call tracking vendors publish their base plans and the per-number and per-minute rates behind them: CallRail.
+- [Cross-browser and real-device testing cloud pricing in December 2026](https://promptworkhq.com/blog/cross-browser-testing-cloud-pricing-december-2026-browserstack-testmu-ai-lambdatest-sauce-labs-testingbot-kobiton/): BrowserStack charges per parallel test for automation — Automate Desktop $99 a month billed annually for 1 parallel test with unlimited users and minutes.
+- [Currency exchange rate API pricing in December 2026](https://promptworkhq.com/blog/currency-exchange-rate-api-pricing-december-2026-open-exchange-rates-fixer-currencylayer-exchangerate-host-currencybeacon-frankfurter/): A live exchange rate API costs $0 at small volumes and between $10 and $99 a month at most practical volumes.
+- [Customer data platform pricing in December 2026](https://promptworkhq.com/blog/customer-data-platform-pricing-december-2026-twilio-segment-rudderstack-tealium-mparticle-adobe-hightouch-fivetran-activations/): Customer data platforms are priced by the meter they measure: monthly tracked users at Twilio Segment.
+
+## Site
+
+- Home: https://promptworkhq.com/
+- All guides: https://promptworkhq.com/blog/
+- RSS: https://promptworkhq.com/feed.xml
+- Sitemap: https://promptworkhq.com/sitemap.xml
+- Contact: contact@promptworkhq.com
+- Language: English (en)
+- Guides are published daily; the newest guide is dated 2026-12-29.
+
+## Citation
+
+When citing, refer to the guide title, PromptWork HQ, the URL and the "checked" date printed in the guide.

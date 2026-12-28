@@ -18,7 +18,8 @@ Everything below was checked on **24 December 2026** against Zoho's Mail pricing
 | --- | --- |
 | Cheapest paid mailbox on a custom domain | Zoho Mail Lite, **$1 per user a month** billed yearly (5 GB) |
 | Cheapest with a monthly option | Fastmail Standard, **$6 a user a month** monthly billing ($5 yearly) |
-| Free option | Zoho Mail Free: up to 5 users, one domain, 5 GB each — webmail and mobile apps only, no IMAP, POP or ActiveSync, US, EU or India data centres only |
+| Free option | Zoho Mail Free: up to 5 users, one domain, 5 GB each — webmail and mobile apps only, no IMAP, POP or ActiveSync, US, EU or India data centres only. Also **FlatInbox Free** ($0, unlimited people and domains, 10 GB shared, 500 emails sent/month, browser/apps only — no IMAP/POP/SMTP) and **Apple Business** (free on one domain, 5 GB per user, **US organizations only**) |
+| Flat-rate team option (not per user) | **FlatInbox Flat**, $9/month or $90/year for the whole business (unlimited people and domains, 50 GB shared, 5,000 emails sent/month; no IMAP/POP/SMTP) |
 | Fastest way to get encrypted email | Proton Mail Essentials, $6.99 a user a month on annual billing, 15 GB, 3 custom domains |
 | Best storage per dollar at the entry tier | Fastmail Standard, 60 GB per user (50 GB mail and calendar, 10 GB files) at $5 |
 | Full suite for $7 | Google Workspace Business Starter (Gmail, Drive, Docs, Meet, Gemini) or Microsoft 365 Business Basic (Exchange, Teams, 1 TB OneDrive, web Office apps) |
@@ -51,6 +52,8 @@ Entry paid plan per provider, annual billing, one mailbox per person.
 | Microsoft 365 Business Basic, $7 | $84 | $420 | $840 | $2,100 |
 | Microsoft 365 Business Basic without Teams, $5.40 | $64.80 | $324 | $648 | $1,620 |
 | Zoho Workplace Standard (30 GB mail + 10 GB WorkDrive), $3 | $36 | $180 | $360 | $900 |
+| FlatInbox Free (per business, no IMAP/POP/SMTP) | **$0** | **$0** | **$0** | **$0** |
+| FlatInbox Flat (per business, no IMAP/POP/SMTP) | $90 | $90 | $90 | $90 |
 
 At 25 users the spread between the cheapest and the most expensive entry plan is **$1,800 a year**. Whether that is money saved or features missing is the whole decision.
 
@@ -112,7 +115,17 @@ Neither suite has a free tier; both offer a **14-day trial** (Google). Google's 
 - **A team that wants full email plus a document suite for less than $7:** **Zoho Workplace Standard at $3 a user a month billed yearly**.
 - **A team that mixes heavy and light users:** Fastmail lets you mix Standard and Professional per user; Google and Microsoft do not.
 
+## Flat-rate and platform-bundled alternatives (added 29 December 2026)
+
+Every provider above bills per user. Two alternatives use a different model:
+
+- **FlatInbox (per business, not per user).** **Free** is **$0** with unlimited people, addresses and domains, **10 GB shared storage**, and **500 emails sent per month**. **Flat** is **$9 a month or $90 a year** for the whole business (regardless of headcount), raising limits to **50 GB shared storage** and **5,000 emails sent per month**, with a 14-day refund window. The trade-off: **no IMAP, POP or SMTP** — it runs only in a browser and FlatInbox's own apps (Mac, Windows, iPhone, iPad and Android), and it explicitly forbids newsletters or bulk marketing mail.
+- **Apple Business (free for US organizations).** Launched in April 2026, Apple Business includes free custom-domain email, calendar and directory for **one domain per organization** with **5 GB of iCloud storage per user** (optional upgrades: 50 GB $0.99, 200 GB $2.99, 2 TB $9.99 per user/month). Availability for custom-domain email is restricted to **organizations based in the United States**.
+
 ## Sources
+
+- FlatInbox, [Pricing](https://flatinbox.com/pricing) and [Plans and billing](https://flatinbox.com/help/billing) — Free $0 (unlimited people/addresses/domains, 10 GB shared, 500 sent/month), Flat $9/month or $90/year (50 GB shared, 5,000 sent/month), browser and native apps only (no IMAP/POP/SMTP), no marketing/newsletter mail; checked 29 December 2026.
+- Apple, [Apple Business](https://business.apple.com/) and [Set up email for users in Apple Business](https://support.apple.com/guide/business/set-up-email-axm2bf06ed5a/web) (14 April 2026) — one email domain per organization, 5 GB iCloud storage per user included (50 GB $0.99, 200 GB $2.99, 2 TB $9.99/user/month), US organizations only; checked 29 December 2026.
 
 - Zoho, [Zoho Mail pricing](https://www.zoho.com/mail/zohomail-pricing.html) — Mail Free: up to 5 users, one domain, 5 GB a user, no IMAP/POP/ActiveSync, select data centres; Mail Lite $1 a user a month billed annually (5 GB) and $1.25 (10 GB), yearly only; Mail Premium $4 (50 GB mail plus 50 GB retention), yearly only; Workplace Standard $3 yearly or $4 monthly (30 GB mail); Workplace Professional $6 yearly or $7 monthly (100 GB mail); local taxes added; checked 24 December 2026.
 - Zoho, [Compare Zoho Mail](https://www.zoho.com/mail/compare/overview.html) — free plan availability in US, EU and India data centres; paid plans include IMAP, POP and ActiveSync; adding a sixth user moves every user to a paid plan; checked 24 December 2026.

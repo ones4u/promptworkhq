@@ -1,6 +1,8 @@
 ---
 title: "Sora is gone: what a minute of AI video costs on Veo, Runway and Kling in December 2026"
 description: OpenAI shut Sora's app in April 2026 and its API in September, with no replacement. Here is what the three remaining video tools charge per clip and per finished minute — Google Flow and Vertex, Runway's credit plans and Kling's tiers — and what a three-minute video really costs once you allow for retakes.
+seo_title: "AI video cost 2026: Veo, Runway and Kling per minute"
+seo_desc: "With Sora gone, what Veo (Google Flow and Vertex), Runway credits and Kling charge per clip and per minute — and a 3-minute video with retakes."
 slug: ai-video-generation-cost-veo-runway-kling-2026
 date: 2026-12-17
 tags: AI tools, video generation, SaaS pricing

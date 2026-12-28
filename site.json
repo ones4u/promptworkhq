@@ -1,9 +1,9 @@
 {
   "name": "PromptWork HQ",
   "initials": "PW",
-  "title": "PromptWork HQ — AI tools and remote-work software, priced and compared",
+  "title": "PromptWork HQ — AI tools and SaaS pricing, compared",
   "tagline": "What AI and productivity subscriptions actually cost, and which tier earns its keep.",
-  "description": "Comparisons of AI assistants, remote-work tools and productivity SaaS: current plan prices, usage limits and what each tier really includes, checked against the vendor's own pricing pages.",
+  "description": "Comparisons of AI assistants, SaaS and remote-work tools: current plan prices, usage limits and what each tier includes, checked at the vendor.",
   "author": "PromptWork HQ",
   "email": "frise4u@gmail.com",
   "domain": "promptworkhq.com",
@@ -37,10 +37,17 @@
     "kicker": "Optional companion ebook",
     "title": "The 2027 AI, API & SaaS Cost Optimization Playbook",
     "blurb": "Our 244-page playbook: 35 chapters and 319 tables on what AI models, APIs, cloud and SaaS actually cost — LLM API token bills, infrastructure, observability, CI/CD, workflow automation, payment rails and three full monthly stack budgets (Solo $124.63, Startup $778.14, SMB $3,386.84) — checked against each vendor's own pricing pages in December 2026.",
-    "specs": ["A4 244-page PDF", "EPUB", "259×10 cost comparison CSV", "319 tables"],
+    "specs": [
+      "A4 244-page PDF",
+      "EPUB",
+      "259×10 cost comparison CSV",
+      "319 tables"
+    ],
     "price": "$15",
     "payhip": "https://payhip.com/b/K7WLZ",
     "note": "Our own companion guide, written by the same team as this site. Optional — every article stays free to read."
   },
-  "extra_head": "<meta name=\"google-adsense-account\" content=\"ca-pub-6021628303154540\">\n<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6021628303154540\" crossorigin=\"anonymous\"></script>"
+  "extra_head": "<meta name=\"google-adsense-account\" content=\"ca-pub-6021628303154540\">\n<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6021628303154540\" crossorigin=\"anonymous\"></script>",
+  "blog_title": "PromptWork HQ guides: AI tool and SaaS prices, checked",
+  "blog_description": "Every PromptWork HQ guide: AI tools, SaaS and remote-work software pricing in 2026, checked against vendor pricing pages, newest first."
 }

@@ -1,6 +1,8 @@
 ---
 title: "What 1,000 images a month costs on Midjourney, Adobe Firefly and ChatGPT in December 2026"
 description: Three different billing models for AI images — GPU hours, credits, and a bundled chat subscription — costed out per image, with the plans, limits and licensing rules each vendor publishes in December 2026.
+seo_title: "1,000 AI images a month: Midjourney vs Firefly vs ChatGPT"
+seo_desc: "What 1,000 AI images a month costs on Midjourney, Adobe Firefly and ChatGPT in December 2026: GPU hours, credits and bundled plans per image."
 slug: ai-image-generation-cost-midjourney-firefly-chatgpt-2026
 date: 2026-12-17
 tags: AI tools, image generation, SaaS pricing

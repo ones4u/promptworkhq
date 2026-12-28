@@ -1,6 +1,8 @@
 ---
 title: "Cursor vs GitHub Copilot vs Windsurf in December 2026: what the three plans cost now (and what changed)"
 description: Cursor is now Grok Build and Windsurf is now Devin Desktop. The December 2026 prices, included usage and limits for Grok Build, GitHub Copilot and Devin Desktop, compared from the vendors' own pages.
+seo_title: "Cursor vs GitHub Copilot vs Windsurf: December 2026 prices"
+seo_desc: "Cursor is now Grok Build and Windsurf is Devin Desktop: December 2026 prices, included usage and limits for Grok Build, GitHub Copilot and Devin Desktop."
 slug: cursor-vs-github-copilot-vs-windsurf-2026
 date: 2026-12-17
 tags: ai coding, developer tools, pricing

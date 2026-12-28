@@ -1,6 +1,8 @@
 ---
 title: "What a three-minute AI song costs in December 2026: Suno's 20 downloads a month against ElevenLabs' 900 credits a minute"
 description: Suno meters AI music by credits plus a hard download allowance; ElevenLabs meters it by the minute at about 900 credits. Priced across 10, 20, 40 and 60 songs a month, the cheaper vendor changes four times — and on Suno the downloads, not the credits, are what runs out.
+seo_title: "AI song cost 2026: Suno downloads vs ElevenLabs credits"
+seo_desc: "Suno meters AI music by credits plus a hard download cap; ElevenLabs by about 900 credits a minute. Costs at 10, 20, 40 and 60 songs a month."
 slug: ai-music-generation-cost-suno-elevenlabs-2026
 date: 2026-12-18
 tags: AI tools, AI music, Suno, ElevenLabs, SaaS pricing
