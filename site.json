@@ -33,5 +33,14 @@
       "label": "Contact"
     }
   ],
+  "ebook": {
+    "kicker": "Optional companion ebook",
+    "title": "The 2027 AI, API & SaaS Cost Optimization Playbook",
+    "blurb": "Our 244-page playbook: 35 chapters and 319 tables on what AI models, APIs, cloud and SaaS actually cost — LLM API token bills, infrastructure, observability, CI/CD, workflow automation, payment rails and three full monthly stack budgets (Solo $124.63, Startup $778.14, SMB $3,386.84) — checked against each vendor's own pricing pages in December 2026.",
+    "specs": ["A4 244-page PDF", "EPUB", "259×10 cost comparison CSV", "319 tables"],
+    "price": "$15",
+    "payhip": "https://payhip.com/b/K7WLZ",
+    "note": "Our own companion guide, written by the same team as this site. Optional — every article stays free to read."
+  },
   "extra_head": "<meta name=\"google-adsense-account\" content=\"ca-pub-6021628303154540\">\n<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6021628303154540\" crossorigin=\"anonymous\"></script>"
 }
