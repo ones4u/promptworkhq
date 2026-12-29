@@ -185,7 +185,7 @@ Mitchell 1's Manager SE product page â€” "Auto Shop Management That Does It Allâ
 - **Extra users.** Shopmonkey $20 a month each. Tekmetric and Shop-Ware: unlimited at no extra charge. AutoLeap: capped by tier (3, 5, unlimited).
 - **Tire and heavy-duty work.** Tekmetric Tire Suite **+$70 a month per shop**; Shopmonkey Heavy Duty is custom-priced.
 - **Marketing, reviews and AI reception.** Shopmonkey Concierge $149/mo ($134 annual), Reviews Manager $99/mo ($89), CRM Essentials $349/mo ($314); AutoLeap AI Receptionist $99/mo; Tekmetric Marketing and Shop-Ware Google Ads enablement are quoted (and Google Ads management fee and ad budget are excluded on Shop-Ware's Ultimate+).
-- **Contract terms.** Tekmetric: no long-term contracts, month-to-month or annual. Shop-Ware: month-to-month without an annual contract. Shopmonkey: the page states customers can cancel anytime and switch plans mid-month. AutoLeap: monthly and annual billing, "minimal set up fees".
+- **Contract terms.** Tekmetric: no long-term contracts, month-to-month or annual. Shop-Ware: month-to-month without an annual contract. Shopmonkey: its pricing FAQ has entries headed "Can I cancel anytime?" and "What if I switch plans mid-month?". AutoLeap: monthly and annual billing, "minimal set up fees".
 - **Tax and currency.** USD, excluding tax. AutoLeap also offers CAD pricing; Tekmetric and the others price in USD.
 
 ## Where the sources disagree or leave a gap
