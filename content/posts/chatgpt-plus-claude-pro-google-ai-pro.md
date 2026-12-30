@@ -8,6 +8,12 @@ date: 2026-12-15
 tags: ai tools, subscriptions, comparison
 ---
 
+## Quick Summary (TL;DR)
+
+- **All three mainstream AI subscriptions cost about $20 a month in December 2026:** ChatGPT Plus $20, Claude Pro $20 (or $17 a month on the $200 annual plan) and Google AI Pro $19.99.
+- **What the $20 buys is different:** ChatGPT Plus is the one built for agents, Codex, scheduled tasks and Sites but keeps the same 54K instant / 256K reasoning context as Go; Claude Pro unlocks Opus, Claude Code and up to 1M context with 1x limits every 5 hours and every week; Google AI Pro brings Gemini 4 Neon, a 1M-token context and Google apps integration plus 5TB storage, YouTube Premium Lite and $10 a month in Google Cloud credits.
+- **Cheaper paid tiers sit below all three:** ChatGPT Go at $8, Google AI Plus at $4.99 and Claude's free tier (Sonnet and Haiku); the next tiers up are ChatGPT Pro from $100, Claude Max $100 and Google AI Ultra at $99.99 or $199.99 a month.
+
 Three companies now sell the same promise at almost the same price: $20 a month for the good version of their assistant. ChatGPT Plus is $20, Claude Pro is $20, Google AI Pro is $19.99. The tiers look interchangeable until you read the plan tables, at which point they turn out to be aimed at quite different people.
 
 Everything below is taken from the three vendors' own pricing pages on **17 December 2026**, in US dollars, before tax. Local prices differ and are usually shown with VAT included in the EU and UK.
@@ -67,6 +73,24 @@ The reason many people should consider it anyway is what comes attached: 5TB of 
 ## What we did not verify
 
 We have not run side-by-side benchmarks on any of these models, and we have not measured how quickly each tier's limits are reached in real work — the vendors publish "expanded" and "1x" rather than message counts, so no honest comparison of that exists from the outside. The model names, prices and plan contents above are as published on the dates cited; all three companies change them without much warning.
+
+## Frequently Asked Questions
+
+### Which of the three is best for very long documents?
+
+Claude Pro has the headline context of up to 1M, varying by model, and is the only one with a real annual price: $17 a month when you pay $200 up front (a 15% saving). Google AI Pro also offers a 1M-token context. ChatGPT Plus lists 54K for its instant model and 256K for reasoning models.
+
+### How much are ChatGPT Plus, Claude Pro and Google AI Pro in December 2026?
+
+ChatGPT Plus is $20 a month, Claude Pro $20 a month or $17 a month on the annual plan, and Google AI Pro $19.99 a month, in US dollars before tax. Local prices differ and usually include VAT in the EU and UK.
+
+### What is the cheapest way to get a paid AI assistant?
+
+ChatGPT Go at $8 a month and Google AI Plus at $4.99 a month are the cheap tiers below the $20 plans, and Claude's free tier still gives you Sonnet and Haiku. If you already pay Google for storage or YouTube Premium, Google AI Pro's bundle (5TB storage, YouTube Premium Lite in select countries, $10 a month in Google Cloud credits) can change the arithmetic.
+
+### Which $20 plan is best if I want the assistant to do tasks rather than chat?
+
+ChatGPT Plus: agentic actions across apps and files, Codex on desktop, web and mobile, expanded projects, scheduled tasks and Sites. Claude Pro adds Claude Code and Claude in Chrome, while Google AI Pro puts Gemini inside Gmail, Docs, Sheets, Drive and Slides.
 
 ## Sources
 
