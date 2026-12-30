@@ -6,6 +6,12 @@ date: 2026-12-18
 tags: AI tools, SaaS pricing, API costs
 ---
 
+## Quick Summary (TL;DR)
+
+- **On the same workload — 10 million input tokens and 2 million output tokens a month, with 70% of the input cached — the December 2026 list prices run from $1.37 a month on GPT-6 Luna or Claude Haiku 5.5 to $106.80 on GPT-6.3 Astra, a 78× spread.** The balanced tier is $26.70 on GPT-6.2 Sol and Claude Sonnet 5.5, and $20.03 on Gemini 4 Hydrogen.
+- **Output tokens cost 4–5× input tokens, cached input is billed at one-twentieth of the input rate, and long prompts carry surcharges:** OpenAI doubles its rates at 272,000 input tokens and above, Anthropic's Haiku 5.5 jumps fivefold above 100,000 tokens, and Gemini 4 charges one rate at any length.
+- **Two Google changes are already scheduled: Gemini 3.8 Flash doubles from $0.75/$3.75 to $1.50/$7.50 on 1 January 2027 (the workload goes from $10.28 to $20.55 a month), and from 12 January 2027 Gemini 4 cache writes cost 1.25× the base input rate.** Batch processing is 50% off at all three providers.
+
 Every provider now publishes a table of dollars per million tokens, and the tables look comparable. They are not, quite. The same workload can cost $1.37 or $106.80 a month depending on which model answers it, and four rules buried in the price pages — cache reads, long-prompt surcharges, batch discounts and a tokenizer change — move the real bill further than the headline rate suggests.
 
 Below are the list prices OpenAI, Anthropic and Google published on **18 December 2026**, costed against one workload: a customer-facing assistant that sends **10 million input tokens and 2 million output tokens a month**, with **70% of the input a repeated system prompt** that can be served from cache.
@@ -92,6 +98,28 @@ For a team that chose Flash for cost, the same workload above goes from **$10.28
 ## What we did not verify
 
 These are list prices read from the three providers' own pricing pages on **18 December 2026**, in US dollars, for standard pay-as-you-go text in and text out. They exclude enterprise agreements, committed-use discounts, sales-negotiated rates, taxes and regional surcharges beyond those noted. The workload is a model, not a benchmark: your own token counts depend on prompt length, answer length and how much of your prompt actually caches. Prices in this category change monthly — the Google changes on 1 January and 12 January 2027 are already scheduled — so check the page before you sign a budget.
+
+## Frequently Asked Questions
+
+### How much does 10 million tokens a month cost on OpenAI, Anthropic and Google in December 2026?
+
+For 10 million input tokens and 2 million output tokens a month with 70% of the input cached: **GPT-6.3 Astra $106.80, Claude Fable 5.2 $105.40, Claude Opus 5.5 and Gemini 4 Carbon $53.40, Gemini 4 Neon $40.05, GPT-6.2 Sol and Claude Sonnet 5.5 $26.70, Gemini 4 Hydrogen $20.03, GPT-6.1 Terra $13.35, Gemini 3.8 Flash $10.28 (introductory rate to 31 December 2026), and GPT-6 Luna and Claude Haiku 5.5 $1.37.**
+
+### Why is cached input so much cheaper, and when does caching cost more?
+
+Cached input is billed at **one-twentieth** of the standard input rate at all three providers — GPT-6.3 Astra's cached input is $0.40 against $8, Claude Fable 5.2's $0.20 against $8, Gemini 4 Carbon's $0.20 against $4. Anthropic also charges for **writing** a cache: $2.50 per million tokens for a five-minute write and $4 for an hour on Sonnet 5.5, against $0.10 for a hit, so caching a prompt you use only twice costs more than not caching it. From 12 January 2027 Gemini 4 cache writes cost 1.25× the base input rate.
+
+### What is the long-prompt surcharge?
+
+OpenAI applies its Long rates — double — at **272,000 input tokens and above** for the whole request (GPT-6.3 Astra $16/$80, GPT-6.2 Sol $4/$20). Anthropic's Haiku 5.5 costs $0.10/$0.50 up to 100,000 tokens and **$0.50/$2.50 above it — a fivefold jump**. Google's Gemini 4 models charge one rate at any prompt length.
+
+### Which model is cheapest for a general assistant?
+
+The cheapest of the 12 models here are **GPT-6 Luna and Claude Haiku 5.5 at $0.10/$0.50** ($1.37 a month for the workload), and **Gemini 3.8 Flash at $0.75/$3.75** — but Flash doubles to $1.50/$7.50 on 1 January 2027. In the balanced tier, **Gemini 4 Hydrogen ($1.50/$7.50, $20.03)** undercuts **GPT-6.2 Sol and Claude Sonnet 5.5 (both $2/$10, $26.70)**; batch processing at 50% off applies to all three.
+
+### What changes in January 2027?
+
+**Gemini 3.8 Flash doubles** its input, output and cached rates on 1 January 2027 ($0.75/$3.75/$0.075 to $1.50/$7.50/$0.15), taking the workload from $10.28 to $20.55 a month; explicit-cache storage doubles from $0.50 to $1.00 per million tokens per hour. From **12 January 2027** Gemini 4 cache writes cost 1.25× base input. OpenAI's promotional Ultrafast pricing ends **28 February 2027**, after which Ultrafast costs 6× standard for Astra and Sol.
 
 ## Sources
 
