@@ -15,6 +15,8 @@ December 2026, SaaS pricing, pricing, 2026, AI tools, subscriptions, micro-SaaS,
 
 ## Key guides
 
+- [Photography studio CRM and business software pricing in December 2026](https://promptworkhq.com/blog/photography-studio-crm-business-software-pricing-december-2026-honeybook-dubsado-pixieset-sprout-studio-studio-ninja-shootproof-pic-time-cloudspot-vsco-workspace/): HoneyBook $29–$109/mo annual ($36–$129 monthly), Dubsado $335 or $525 a year, Pixieset $8–$55 a month, Sprout Studio $19–$69, Studio Ninja $16–$40, ShootProof $8.33–$50, Pic-Time $7–$42, CloudSpot $7–$50, and VSCO Workspace now only inside VSCO One at $499.99 a year.
+- [Tour and activity booking software pricing in December 2026](https://promptworkhq.com/blog/tour-activity-booking-software-pricing-december-2026-checkfront-rezdy-bokun-bookeo-xola-fareharbor-peek-pro-monthly-booking-fees/): Checkfront €99/$99 a month + 3%, Rezdy $49–$249 + 3%, Bókun $49–$499 + 1–1.5% (0% on Viator and offline), Bookeo $14.95–$119.95 flat with no commission, Xola 2.39% + 30¢ card rate and no published subscription, FareHarbor $0 a month with a 6% guest booking fee in its examples, Peek Pro quote-only.
 - [AI image API pricing 2026: $0.003 to $0.21 per 1K image](https://promptworkhq.com/blog/ai-image-generation-api-pricing-openai-google-fal-replicate-2026/): What 1,000 images cost on OpenAI GPT-Image 2.6, Google Nano Banana, fal and Replicate: $0.003 on FLUX.1 schnell to about $0.211 on GPT-Image 2.6.
 - [AI writing tools 2026: Grammarly $12, Jasper $69 a seat](https://promptworkhq.com/blog/ai-writing-assistants-pricing-grammarly-jasper-copyai-2026/): Grammarly Pro from $12 a month, Jasper Pro $69 a seat, Copy.ai Chat $29 for 5 seats — what one writer and a team of five actually pay.
 - [AI song cost 2026: Suno downloads vs ElevenLabs credits](https://promptworkhq.com/blog/ai-music-generation-cost-suno-elevenlabs-2026/): Suno meters AI music by credits plus a hard download cap; ElevenLabs by about 900 credits a minute. Costs at 10, 20, 40 and 60 songs a month.
@@ -42,7 +44,7 @@ December 2026, SaaS pricing, pricing, 2026, AI tools, subscriptions, micro-SaaS,
 - Sitemap: https://promptworkhq.com/sitemap.xml
 - Contact: contact@promptworkhq.com
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-29.
+- Guides are published daily; the newest guide is dated 2026-12-30.
 
 ## Citation
 
