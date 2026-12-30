@@ -15,6 +15,8 @@ December 2026, SaaS pricing, pricing, 2026, AI tools, subscriptions, micro-SaaS,
 
 ## Key guides
 
+- [Pool service software pricing in December 2026: Skimmer, Pool Brain, Pool Office Manager, EZPool](https://promptworkhq.com/blog/pool-service-software-pricing-december-2026-skimmer-pool-brain-pool-office-manager-ezpool/): Skimmer $1.00 or $2.00 per serviced pool a month from $49 or $98 (unlimited techs; AI Phone $99, Marketing Suite $150, Bookkeeping from $198), Pool Brain $50 base plus $65 per active field technician ($375 at 5 techs), Pool Office Manager $125 first user plus $25 per additional active user, EZPool $39 flat; a 150-pool, 3-tech round costs $200 to $300 on the per-unit tools.
+- [Real estate CRM software pricing in December 2026: Follow Up Boss, Wise Agent, Real Geeks, Sierra Interactive, Lofty, BoldTrail, BoomTown](https://promptworkhq.com/blog/real-estate-crm-software-pricing-december-2026-follow-up-boss-wise-agent-real-geeks-sierra-interactive-lofty-boldtrail-boomtown-lone-wolf-relationships/): Follow Up Boss Grow $69 a user ($58 annual; calling add-on $39/$33), Pro $499 for 10 users ($416 annual), Platform $1,000 for 30 ($833); Wise Agent $49 a month or $499 a year for up to five on a shared login; Real Geeks Platform $399 plus $500 setup with tiered extra users; Sierra Essentials $359.95 annual ($424.95 monthly plus $500 setup) and Growth $599.95; Lofty, BoldTrail, BoomTown quote-only, LionDesk wound down in 2025.
 - [Funeral home management software pricing in December 2026](https://promptworkhq.com/blog/funeral-home-management-software-pricing-december-2026-gather-passare-frontrunner-srs-computing-tribute-halcyon-osiris-funeralhq-tukios/): Gather free to start and about $250 a month for a 100-call firm (founder, FuneralVision); Passare, FrontRunner ($1,500 cancellation data-backup fee) and SRS/Tribute quote-only; Halcyon $295 directory listing; Osiris $140–$200 a month at 150 cases; FuneralHQ $250 per location; Tukios websites $0 and $20 per tribute video.
 - [Moving company CRM and estimating software pricing in December 2026](https://promptworkhq.com/blog/moving-company-crm-estimating-software-pricing-december-2026-smartmoving-supermove-elromco-moveboard-granot-moveitpro-moverbase-drivesales/): Elromco MoveBoard $289–$399, Granot $325–$495 (Legacy $99–$400), MoveitPro+ $365–$449 by term ($310 prepaid on 36 months), MoveitPro Lite $200, MoverBase $0–$299 by jobs, DriveSales $99–$599 per office; SmartMoving quote-only (Capterra $399); Supermove quote-only; Oncue closed in 2024.
 - [Optometry practice management and EHR software pricing in December 2026](https://promptworkhq.com/blog/optometry-practice-management-ehr-software-pricing-december-2026-revolutionehr-eyefinity-encompass-crystal-pm-maximeyes-compulink-officemate-my-vision-express/): RevolutionEHR $319 exam-only, $455 Core, $660 Advanced, $830 Premium; Eyefinity Encompass $340 Essential and $758 Enhanced (one location, one doctor, first year, EncompassPay 2.7% + $0.10 required); Crystal PM added doctors $150–$290 a month; MaximEyes, Compulink, OfficeMate and My Vision Express quote-only.
@@ -52,7 +54,7 @@ December 2026, SaaS pricing, pricing, 2026, AI tools, subscriptions, micro-SaaS,
 - Sitemap: https://promptworkhq.com/sitemap.xml
 - Contact: contact@promptworkhq.com
 - Language: English (en)
-- Guides are published daily; the newest guide is dated 2026-12-30.
+- Guides are published daily; the newest guide is dated 2026-12-31.
 
 ## Citation
 
