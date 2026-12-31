@@ -1,16 +1,24 @@
 ---
 title: "E-commerce platform pricing in December 2026: Shopify from $29, BigCommerce from $29, Squarespace from $19, Wix from $17 and WooCommerce from $0 — plus the fees that decide the real bill"
 description: "The subscription is the cheap part of running an online store; card rates and platform fees are where the bill is decided. In December 2026 Shopify charges $29/$89/$359 a month billed yearly (or $39/$105/$399 monthly), BigCommerce $29/$79/$299, Squarespace $19/$29/$49/$99, Wix $17/$29/$39/$159 and WooCommerce is free with hosting from $25 a month. Here are every plan, the card rates from 2.5% + 30¢ to 2.9% + 30¢, transaction fees, GMV caps, trials and worked examples at $10,000 a month — checked on 24 December 2026."
+seo_title: "E-commerce platform pricing 2026: Shopify, BigCommerce, Wix"
+seo_desc: "Shopify from $29, BigCommerce from $29, Squarespace from $19, Wix from $17 and WooCommerce from $0 — card rates, transaction fees and worked examples."
 slug: ecommerce-platform-pricing-december-2026-shopify-bigcommerce-squarespace-wix-woocommerce
 date: 2026-12-24
 tags: ecommerce, Shopify, BigCommerce, Squarespace, Wix, WooCommerce, pricing, subscriptions, December 2026
 ---
 
+## Quick Summary (TL;DR)
+
+- **In December 2026 the entry prices (US, annual billing) are Shopify Basic $29, BigCommerce Core $29, Squarespace Core $29 ($19 Basic without payments), Wix Core $29 (Light $17 cannot take payments) and WooCommerce $0 plus hosting of $25–$350 a month.** Monthly billing costs more: Shopify $39, BigCommerce $39, Squarespace $39 ($25 Basic), Wix $36 ($24 Light).
+- **The plan decides the card rate and the fees: Shopify Payments charges 2.9% + 30¢ on Basic down to 2.5% + 30¢ on Advanced, and takes 2%/1%/0.6% if you use another provider; Squarespace's $19 Basic plan adds a 2% transaction fee; BigCommerce's Open Payment Provider Fee is 2.0%/1.0%/0.6% unless you use an embedded provider.** On a $10,000-a-month store the card fee alone is $310–$350, several times the cheapest plan.
+- **Shopify's annual Grow and Advanced prices were being tested in December; on 31 December 2026 Shopify's own page served the lower level ($79 Grow, $299 Advanced) rather than the $89/$359 it showed on 24 December.** BigCommerce's 50% first-year offer for annual plans bought by 31 December 2026 was still displayed on 31 December (Core $19.50, Growth $52.50, Scale $199.50). Checked 24 December 2026 and re-checked 31 December 2026.
+
 **An e-commerce platform's monthly price is not its cost.** On a store taking **$10,000 a month** the card-processing fee alone is $310 to $350, several times the cheapest plan. The plan matters mainly for the transaction fees it waives, the card rate it unlocks and the sales volume it caps.
 
 In December 2026 the entry prices (US, annual billing) are **Shopify Basic $29 a month** ($39 monthly), **BigCommerce Core $29** ($39 monthly), **Squarespace Core $29** ($39 monthly), **Wix Core $29** ($36 monthly) and **WooCommerce $0** plus hosting the platform says runs **$25 to $350 a month** for most stores. Squarespace's cheapest plan is **$19** but takes a 2% transaction fee on sales; Wix's cheapest plan that accepts payments is **Core at $29**, not **Light at $17**.
 
-Everything below was checked on **24 December 2026** against each vendor's own pricing page. Prices are US list prices before sales tax unless stated. Two things change the numbers: Shopify's annual Grow and Advanced prices were being tested at two levels in December (see below), and Wix and Shopify show different currencies and taxes depending on where you are reading from.
+Everything below was checked on **24 December 2026** and re-checked on <time datetime="2026-12-31">31 December 2026</time> against each vendor's own pricing page. **Checked 2026-12-31.** On the re-check, Shopify's page now shows the lower annual Grow and Advanced prices ($79 and $299), BigCommerce still shows the first-year half-price offer, Squarespace and WooCommerce show the same prices, and Wix served a region-priced page including GST. Prices are US list prices before sales tax unless stated. Two things change the numbers: Shopify's annual Grow and Advanced prices were being tested at two levels in December (see below), and Wix and Shopify show different currencies and taxes depending on where you are reading from.
 
 ## The entry plans at a glance
 
@@ -147,22 +155,48 @@ The lesson: at this size the plans cluster around **$375 to $430 a month**, and 
 | Developer or WordPress user who wants no platform fee | WooCommerce | $0 platform, pay for hosting and extensions; own the stack |
 | Using Stripe, Klarna, PayPal or Adyen and wanting no extra platform cut | BigCommerce (embedded providers) or Shopify Payments | Avoid the 1–2% open-provider or third-party fee |
 
+## Frequently Asked Questions
+
+### How much does Shopify cost a month in December 2026?
+
+**Basic $29 a month billed yearly ($39 monthly), Grow $79–$89 billed yearly ($105 monthly) and Advanced $299–$359 billed yearly ($399 monthly), with Plus from $2,300.** On 31 December 2026 Shopify's own pricing page showed the lower annual prices of $79 and $299; on 24 December it showed $89 and $359, part of a December price test. Card rates through Shopify Payments are 2.9% + 30¢ on Basic, 2.7% + 30¢ on Grow and 2.5% + 30¢ on Advanced.
+
+### Which e-commerce platform has the cheapest entry plan?
+
+**WooCommerce at $0 platform fee** (hosting $25–$350 a month for most stores), then **Squarespace Basic at $19 a month billed yearly** — but Basic takes a **2% transaction fee** on sales — and **Wix Light at $17**, which cannot accept payments. The cheapest plan that accepts payments on Squarespace and Wix is **Core at $29**; Shopify Basic and BigCommerce Core are also **$29** annual ($39 monthly).
+
+### What is the difference between Shopify Basic, Grow and Advanced?
+
+Grow ($79–$89 annual) lowers the card rate to 2.7% + 30¢ and the third-party payment-provider fee to 1%; Advanced ($299–$359) lowers them to 2.5% + 30¢ and 0.6%. On a $10,000-a-month store the card-rate difference between Basic (2.9%) and Grow (2.7%) is $20 a month, and the plan price difference is $50 or more.
+
+### What is BigCommerce's Open Payment Provider Fee?
+
+It applies only when you use a payment provider that is not on BigCommerce's embedded list — **2.0% on Core, 1.0% on Growth and 0.6% on Scale**. Embedded providers such as Stripe, PayPal (Braintree, Complete Payments, Wallet), Adyen, Klarna, Afterpay, Clearpay, Affirm, Amazon Pay, Checkout.com and Worldpay carry no BigCommerce order fee.
+
+### Can I still get the BigCommerce half-price first-year offer?
+
+The annual Core, Growth and Scale plans bought by **31 December 2026** show **$19.50, $52.50 and $199.50 a month** for the first year (new customers only); the offer was still on the pricing page on 31 December 2026. The regular annual prices are $29, $79 and $299.
+
+### Which platforms charge a transaction fee on the cheapest plan?
+
+**Squarespace Basic ($19) charges 2%** on sales. **Wix Light ($17) cannot accept payments**, so any payment-enabled Wix plan starts at Core ($29). Shopify charges 2%/1%/0.6% only if you use a payment provider other than Shopify Payments, and WooCommerce itself takes no revenue share (your gateway's rates still apply).
+
 ## Related guides
 
 Our other website and hosting pricing guides cover [VPS and cloud hosting](/blog/vps-cloud-hosting-pricing-december-2026-hostinger-digitalocean-hetzner-cloudways-kinsta/), [domain registrar and DNS pricing](/blog/domain-registrar-dns-pricing-december-2026-cloudflare-porkbun-namecheap-godaddy/), [PaaS hosting](/blog/paas-hosting-pricing-december-2026-vercel-netlify-render-railway-fly-cloudflare/), [headless CMS pricing](/blog/headless-cms-pricing-december-2026-contentful-sanity-storyblok-hygraph-strapi-cloud-directus/), [email marketing](/blog/email-marketing-pricing-december-2026-mailchimp-kit-beehiiv-mailerlite-brevo/), [accounting and invoicing software](/blog/accounting-invoicing-software-pricing-december-2026-wave-zoho-freshbooks-xero-quickbooks/), [merchant of record fees](/blog/merchant-of-record-pricing-december-2026-paddle-polar-creem-dodo-stripe-lemon-squeezy/), [AI website builders](/blog/ai-website-builders-pricing-framer-squarespace-durable-2026/) and [design tools](/blog/design-tools-pricing-december-2026-figma-canva-adobe-sketch-affinity/).
 
-## Sources
+## Sources (re-checked 2026-12-31)
 
-- Shopify, [Pricing](https://www.shopify.com/pricing) — Basic $29 yearly / $39 monthly, Grow $89 / $105, Advanced $359 / $399, Plus from $2,300; card rates 2.9%, 2.7%, 2.5% + 30¢; premium card rates; international +1%; third-party fees 2%, 1%, 0.6%; POS Pro $89/month per location; 3-day trial then $1/month for 3 months; 0.35% tax calculation fee; checked 24 December 2026.
-- Ecommerce Paradise, [Shopify cuts annual Grow to $79, Advanced to $299](https://ecommerceparadise.com/shopify-cuts-annual-plan-prices/) (23 December 2026) — PricingSaaS caught the cut on 22 December after $89/$359 from 10 December; checked 24 December 2026.
-- PulseSignal, [Shopify pricing](https://getpulsesignal.com/pricing/shopify) (read 24 December 2026) — Basic $29, Grow $79, Advanced $299 billed annually; $39/$105/$399 monthly; checked 24 December 2026.
-- Clyro, [Shopify pricing](https://www.clyro.com/platforms/shopify/pricing) (17 December 2026) — $39/$105/$399 monthly, $29/$89/$359 yearly, with $79/$299 shown to some visitors as a test; checked 24 December 2026.
-- BigCommerce, [Pricing](https://www.bigcommerce.com/essentials/pricing/) — Core $39 monthly / $29 annual, Growth $105 / $79, Scale $399 / $299, Performance from $1,499; 50% first-year offer for annual plans bought by 31 December 2026 ($19.50 / $52.50 / $199.50); GMV caps; embedded and open payment providers; checked 24 December 2026.
-- BigCommerce, [Plan and pricing updates 2026](https://www.bigcommerce.com/dm/plan-pricing-updates-2026) — renamed plans from 1 June 2026, GMV thresholds, Open Payment Provider Fee 2.0%/1.0%/0.6%, Scale 0.9% overage above $33,333/month, auto-upgrade at $2M; checked 24 December 2026.
-- Squarespace, [Pricing](https://www.squarespace.com/pricing) — Basic $19/$25, Core $29/$39, Plus $49/$65, Advanced $99/$139; Basic 2% online store transaction fee; card rates 2.9%/2.7%/2.5% + $0.30; contributors; AI credits; 14-day free trial; checked 24 December 2026.
-- Wix, [Premium plans](https://www.wix.com/plans) — Light, Core, Business, Business Elite; annual prices shown with GST at our location; prices vary by location; checked 24 December 2026.
-- Wix, [Wix Premium plans](https://www.wix.com/blog/wix-premium-plans) (16 December 2026) — US before-tax yearly prices $17/$29/$39/$159 and monthly $24/$36/$46/$172; Core is the cheapest plan that accepts payments; checked 24 December 2026.
-- Bootstrap.build, [Wix pricing 2027](https://bootstrap.build/articles/wix-pricing/) (9 December 2026) — Wix Payments 2.9% + $0.30; Pricing Plans fee 4%/2%/0%; ticket fee 2.5%; chargeback $15; checked 24 December 2026.
-- WooCommerce, [Pricing](https://woocommerce.com/pricing/) — $0 platform, hosting $25 to $350/month, extensions $29 to $299/year, no revenue share, 14-day marketplace trial; checked 24 December 2026.
-- WooCommerce, [WooPayments fees](https://woocommerce.com/document/woopayments/fees/) (checked 24 December 2026) — US cards 2.90% + $0.30, international +1.50%, conversion +1.00%, dispute $15, in-person 2.70% + $0.10, $5 per active reader per month, instant payout 1.5%; from 23 November 2026 European merchants pay the international fee on UK-issued cards; checked 24 December 2026.
-- WooCommerce, [WooPayments US](https://woocommerce.com/payments/united-states/) — no setup or monthly fee, pay-as-you-go pricing, 1.5% instant payout fee; checked 24 December 2026.
+- Shopify, [Pricing](https://www.shopify.com/pricing) — Basic $29 yearly / $39 monthly, Grow $89 / $105, Advanced $359 / $399, Plus from $2,300; card rates 2.9%, 2.7%, 2.5% + 30¢; premium card rates; international +1%; third-party fees 2%, 1%, 0.6%; POS Pro $89/month per location; 3-day trial then $1/month for 3 months; 0.35% tax calculation fee; checked 24 December 2026; re-checked 2026-12-31.
+- Ecommerce Paradise, [Shopify cuts annual Grow to $79, Advanced to $299](https://ecommerceparadise.com/shopify-cuts-annual-plan-prices/) (23 December 2026) — PricingSaaS caught the cut on 22 December after $89/$359 from 10 December; checked 24 December 2026; re-checked 2026-12-31.
+- PulseSignal, [Shopify pricing](https://getpulsesignal.com/pricing/shopify) (read 24 December 2026) — Basic $29, Grow $79, Advanced $299 billed annually; $39/$105/$399 monthly; checked 24 December 2026; re-checked 2026-12-31.
+- Clyro, [Shopify pricing](https://www.clyro.com/platforms/shopify/pricing) (17 December 2026) — $39/$105/$399 monthly, $29/$89/$359 yearly, with $79/$299 shown to some visitors as a test; checked 24 December 2026; re-checked 2026-12-31.
+- BigCommerce, [Pricing](https://www.bigcommerce.com/essentials/pricing/) — Core $39 monthly / $29 annual, Growth $105 / $79, Scale $399 / $299, Performance from $1,499; 50% first-year offer for annual plans bought by 31 December 2026 ($19.50 / $52.50 / $199.50); GMV caps; embedded and open payment providers; checked 24 December 2026; re-checked 2026-12-31.
+- BigCommerce, [Plan and pricing updates 2026](https://www.bigcommerce.com/dm/plan-pricing-updates-2026) — renamed plans from 1 June 2026, GMV thresholds, Open Payment Provider Fee 2.0%/1.0%/0.6%, Scale 0.9% overage above $33,333/month, auto-upgrade at $2M; checked 24 December 2026; re-checked 2026-12-31.
+- Squarespace, [Pricing](https://www.squarespace.com/pricing) — Basic $19/$25, Core $29/$39, Plus $49/$65, Advanced $99/$139; Basic 2% online store transaction fee; card rates 2.9%/2.7%/2.5% + $0.30; contributors; AI credits; 14-day free trial; checked 24 December 2026; re-checked 2026-12-31.
+- Wix, [Premium plans](https://www.wix.com/plans) — Light, Core, Business, Business Elite; annual prices shown with GST at our location; prices vary by location; checked 24 December 2026; re-checked 2026-12-31.
+- Wix, [Wix Premium plans](https://www.wix.com/blog/wix-premium-plans) (16 December 2026) — US before-tax yearly prices $17/$29/$39/$159 and monthly $24/$36/$46/$172; Core is the cheapest plan that accepts payments; checked 24 December 2026; re-checked 2026-12-31.
+- Bootstrap.build, [Wix pricing 2027](https://bootstrap.build/articles/wix-pricing/) (9 December 2026) — Wix Payments 2.9% + $0.30; Pricing Plans fee 4%/2%/0%; ticket fee 2.5%; chargeback $15; checked 24 December 2026; re-checked 2026-12-31.
+- WooCommerce, [Pricing](https://woocommerce.com/pricing/) — $0 platform, hosting $25 to $350/month, extensions $29 to $299/year, no revenue share, 14-day marketplace trial; checked 24 December 2026; re-checked 2026-12-31.
+- WooCommerce, [WooPayments fees](https://woocommerce.com/document/woopayments/fees/) (checked 24 December 2026) — US cards 2.90% + $0.30, international +1.50%, conversion +1.00%, dispute $15, in-person 2.70% + $0.10, $5 per active reader per month, instant payout 1.5%; from 23 November 2026 European merchants pay the international fee on UK-issued cards; checked 24 December 2026; re-checked 2026-12-31.
+- WooCommerce, [WooPayments US](https://woocommerce.com/payments/united-states/) — no setup or monthly fee, pay-as-you-go pricing, 1.5% instant payout fee; checked 24 December 2026; re-checked 2026-12-31.
