@@ -13,6 +13,27 @@ PromptWork HQ publishes original English guides, each checked against official p
 
 December 2026, SaaS pricing, pricing, 2026, AI tools, subscriptions, micro-SaaS, ai tools, subscription pricing, developer tools
 
+## Key hubs
+
+- [Home](https://promptworkhq.com/): the $20 AI tier comparison table (ChatGPT Plus vs Claude Pro vs Google AI Pro), what the site covers and the newest guides.
+- [All guides](https://promptworkhq.com/blog/): the complete index of 236 guides, newest first.
+- [About](https://promptworkhq.com/about/): who runs the site, how each guide is checked and the affiliate disclosure.
+
+## Evergreen core guides
+
+- [ChatGPT Plus vs Claude Pro vs Google AI Pro: $20 in 2026](https://promptworkhq.com/blog/chatgpt-plus-claude-pro-google-ai-pro/): What $20 a month buys in December 2026: ChatGPT Plus, Claude Pro and Google AI Pro compared on price, models, context window and bundled extras.
+- [Is ChatGPT Go worth $8? Free, Go and Plus compared line by line](https://promptworkhq.com/blog/chatgpt-go-vs-free-vs-plus/): OpenAI's cheapest paid tier costs $8 and sits between a generous free plan and Plus.
+- [What 10 million tokens a month costs on GPT-6.3, Claude and Gemini in December 2026](https://promptworkhq.com/blog/llm-api-pricing-cost-per-million-tokens-december-2026/): Every current model's list price per million tokens from OpenAI, Anthropic and Google, costed against the same workload.
+- [Claude Code vs Codex vs Gemini CLI: December 2026 costs](https://promptworkhq.com/blog/claude-code-vs-codex-vs-gemini-cli-2026/): Claude Code, OpenAI Codex and Gemini CLI compared: subscription ladders, usage limits, per-token API rates and a worked monthly bill for one workload.
+- [Cursor vs GitHub Copilot vs Windsurf: December 2026 prices](https://promptworkhq.com/blog/cursor-vs-github-copilot-vs-windsurf-2026/): Cursor is now Grok Build and Windsurf is Devin Desktop: December 2026 prices, included usage and limits for Grok Build, GitHub Copilot and Devin Desktop.
+- [AI writing tools 2026: Grammarly $12, Jasper $69 a seat](https://promptworkhq.com/blog/ai-writing-assistants-pricing-grammarly-jasper-copyai-2026/): Grammarly Pro from $12 a month, Jasper Pro $69 a seat, Copy.ai Chat $29 for 5 seats — what one writer and a team of five actually pay.
+- [AI image API pricing 2026: $0.003 to $0.21 per 1K image](https://promptworkhq.com/blog/ai-image-generation-api-pricing-openai-google-fal-replicate-2026/): What 1,000 images cost on OpenAI GPT-Image 2.6, Google Nano Banana, fal and Replicate: $0.003 on FLUX.1 schnell to about $0.211 on GPT-Image 2.6.
+- [AI voice pricing 2026: ElevenLabs $18 per 100,000 chars](https://promptworkhq.com/blog/ai-voice-tts-cost-2026-elevenlabs-openai-google-amazon/): ElevenLabs, Google Cloud, Amazon Polly and OpenAI voice priced per character, per minute and per hour — and OpenAI's TTS shutdown on 6 January 2027.
+- [Password managers in December 2026](https://promptworkhq.com/blog/password-manager-pricing-bitwarden-1password-proton-pass-2026/): Three password managers publish a per-person price and a family price, and then diverge completely on teams.
+- [VPN pricing in December 2026](https://promptworkhq.com/blog/vpn-pricing-december-2026-nordvpn-expressvpn-surfshark-proton/): All four big VPNs advertise about $2 to $3.50 a month, but that number is a multi-year prepayment with free months added.
+- [AI meeting notetakers in December 2026: Granola, Otter.ai and Fireflies priced per seat](https://promptworkhq.com/blog/ai-meeting-notetakers-granola-otter-fireflies-2026/): What Granola, Otter.ai and Fireflies actually charge in December 2026 — free-tier limits, per-seat prices monthly and annually, storage and AI credits.
+- [Email marketing pricing in December 2026](https://promptworkhq.com/blog/email-marketing-pricing-december-2026-mailchimp-kit-beehiiv-mailerlite-brevo/): On 19 December 2026 the official pricing pages put a weekly newsletter to 500 subscribers at $9 (Brevo Starter) to $59 (beehiiv Lite) a month.
+
 ## Key guides
 
 - [AI medical scribe pricing in December 2026: Freed, Heidi, Twofold, Mentalyc](https://promptworkhq.com/blog/ai-medical-scribe-pricing-december-2026-freed-heidi-twofold-mentalyc-upheal-scribeberry-nabla-abridge/): AI medical scribe prices per clinician per month: Freed Starter $59/$39 annual (40 notes), Core $79/$59 (unlimited), Premier $119/$104 (coding, EHR push); Heidi Free, Clinician $150/$110 annual, Max $409/$299 annual, Practice $180 yearly; Twofold $69/$49 annual ($19 first month, unlimited, coding, BAA); Mentalyc Mini $19.99/$14.99 (40 notes), Basic $39.99/$29.99 (100), Pro $69.99/$59.99 (160), Super $119.99/$99.99 (330), Team $59.99 per seat; Upheal Free, AI Notes $39, AI Assistant Pro $39, EHR Pro $99 or $1 per session; Scribeberry Pro $99 (free mode 20 uses a month); quote-only Abridge, Microsoft Dragon Copilot, Suki, DeepScribe; Nabla now organisation-sold; worked annual bills, note caps and BAA terms.
