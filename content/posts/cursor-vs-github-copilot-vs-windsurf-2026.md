@@ -8,6 +8,12 @@ date: 2026-12-17
 tags: ai coding, developer tools, pricing
 ---
 
+## Quick Summary (TL;DR)
+
+- **Cursor is now the Grok Build desktop app and is sold through The X Subscription: Plus $8 a month ($80 a year), Premium $30, Super $100 and Ultra $200 — and Plus excludes cloud agents, automations, Bugbot and third-party models, which start on Premium at $30.** Existing Cursor subscribers keep legacy Pro ($20), Pro+ ($60), Ultra ($200) and Teams plans, but new customers cannot buy them.
+- **GitHub Copilot is $0 / $10 (Pro) / $39 (Pro+) / $100 (Max) per user a month, with monthly AI Credits of $15, $70 and $200 on the paid plans.** Completions are unlimited on paid plans; chat, agent mode, code review, cloud and CLI draw on credits.
+- **Windsurf became Devin Desktop on 2 June 2026: Free, Pro $20, Max $200, Teams $80 a month flat for up to 100 members — monthly billing only.** None of the three publishes the size of its usage pool, so the dollar or credit figures above are the only like-for-like comparison. Checked 17 December 2026; Copilot plan prices re-checked 31 December 2026.
+
 Two of the three names in this comparison no longer sell under their old names. On 2 June 2026 Windsurf became **Devin Desktop**, under Cognition's Devin brand. On 30 November 2026 SpaceXSI announced that **Cursor becomes the Grok Build desktop app**, and Cursor's plans were folded into **The X Subscription** alongside Grok and X.
 
 That matters because old articles still quote "$20 Cursor Pro" and "Windsurf $15". Neither is sold to new customers in December 2026. This guide compares what is actually on sale on 17 December 2026 — Grok Build (formerly Cursor), GitHub Copilot and Devin Desktop (formerly Windsurf) — using the vendors' own pricing pages. Prices are in US dollars, before tax.
@@ -86,6 +92,28 @@ Devin Desktop gives numbers where its rivals give dollars: Pro has a daily and a
 ## What we did not verify
 
 We have not run benchmarks on any of these tools, and we have not measured how far each plan's allowance goes in a real week of coding. The quota descriptions are the vendors' own wording: Grok Build's "base" pool and Devin Desktop's daily and weekly allowance have no published size, so no honest comparison of "which gives more" exists from the outside. Enterprise and team quotes vary by contract. Prices exclude tax and can change; the renaming and repricing in 2026 shows how quickly these pages move.
+
+## Frequently Asked Questions
+
+### Is Cursor still available in December 2026?
+
+Cursor is now the **Grok Build desktop app**, announced on 30 November 2026, and new customers buy **The X Subscription** (bundling Grok, Grok Build and X benefits): Plus **$8 a month ($80 a year)**, Premium **$30 ($300)**, Super **$100 ($1,000)** and Ultra **$200 ($2,000)**. Existing Cursor subscribers keep their legacy plans (Pro $20, Pro+ $60, Ultra $200, Teams Standard $40 a seat) until they switch or cancel — those plans are not sold to new customers.
+
+### How much does GitHub Copilot cost?
+
+**Free $0, Pro $10, Pro+ $39 and Max $100 per user a month.** Pro includes **$15 a month in GitHub AI Credits** ($10 base + $5 flex), Pro+ **$70** ($39 + $31) and Max **$200** ($100 + $100). Completions and next-edit suggestions do not use credits; chat, agent mode, code review, Copilot in the cloud and the CLI do. Premium models such as Opus and delegating tasks to third-party agents (Claude Code, Codex) are listed on Pro+ in the comparison table.
+
+### Is Windsurf gone?
+
+Windsurf became **Devin Desktop** on 2 June 2026 as an over-the-air update, under Cognition's Devin brand; the IDE, extensions and settings carry over. Plans are **Free, Pro $20 a month, Max $200 a month and Teams $80 a month flat for up to 100 members** (Enterprise custom). Pro, Max and Teams are billed monthly only — there is no annual option.
+
+### Which of the three gives cloud agents or automations?
+
+On **Grok Build**, Cloud Agents, Automations, Bugbot, Origin and third-party models start at **Premium ($30)** — Plus ($8) does not include them. **GitHub Copilot Pro ($10)** includes Copilot in the cloud and code review. **Devin Desktop Pro ($20)** includes Devin Cloud cloud agents; Max ($200) adds Devin Bots and higher limits.
+
+### Which plan is billed yearly?
+
+**Grok Build** offers annual billing at about 20% off on Plus and above (Plus $80, Premium $300, Super $1,000, Ultra $2,000 a year). **GitHub Copilot** has no annual option for Pro, Pro+, or Max. **Devin Desktop** is monthly only for Pro, Max and Teams.
 
 ## Sources
 
