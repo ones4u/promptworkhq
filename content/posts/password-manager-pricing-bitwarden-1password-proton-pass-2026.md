@@ -1,10 +1,18 @@
 ---
 title: "Password managers in December 2026: Bitwarden Premium $19.80 a year, Proton Pass $35.88, 1Password $47.88 — and the crossover that makes 1Password cheapest at ten seats"
 description: "Three password managers publish a per-person price and a family price, and then diverge completely on teams. Bitwarden charges $1.65 a month for Premium, $3.99 for six people and $4 a seat for Teams. Proton Pass charges $2.99 a month on offer for Plus, $4.99 for a family of six and $1.99 or $4.99 a seat for business. 1Password charges $3.99, $5.99 and then a flat $24.95 a month for ten seats — which is why its $299.40 a year beats Bitwarden's $480 at ten people and loses at three. What each one actually costs, and the break-even arithmetic."
+seo_title: "Password managers December 2026: Bitwarden vs 1Password vs Proton"
+seo_desc: "Bitwarden Premium $19.80/yr, Proton Pass Plus $35.88, 1Password $47.88; families from $47.88; teams: 1Password $24.95/mo for 10 seats vs Bitwarden $4/user."
 slug: password-manager-pricing-bitwarden-1password-proton-pass-2026
 date: 2026-12-19
 tags: password managers, subscriptions, Bitwarden, 1Password, Proton Pass, pricing, December 2026
 ---
+
+## Quick Summary (TL;DR)
+
+- **One person: Bitwarden Premium is the cheapest paid plan at $1.65 a month ($19.80 a year), followed by Proton Pass Plus at $2.99 ($35.88 a year on its 40% offer, list $4.99) and 1Password Individual at $3.99 ($47.88 a year; $2.99 for the first year only).** Bitwarden's free plan covers unlimited passwords and devices, Proton Free gives 10 aliases, and 1Password has no free plan.
+- **Families: Bitwarden Families is $3.99 a month ($47.88 a year) for six people and Proton Pass Family is $4.99 ($59.88) for six; 1Password Families is $5.99 ($71.88; $4.49 first year) but covers only five people.**
+- **Teams: only 1Password sells a flat block — Teams Starter Pack $24.95 a month for 10 seats ($299.40 a year, about $2.49 a seat) — so at ten people it beats Bitwarden Teams ($4 a seat, $480) and Proton Pass Professional ($4.99 a seat, $598.80); at three people Proton Pass Essentials ($1.99 a seat, minimum 3, $71.64 a year) wins.** Checked on 19 December 2026 and re-checked on 31 December 2026.
 
 **Three password managers, three shapes of price list.** For one person they are close together. For six people they stay in order. For a team of ten the order reverses, because only one of them sells a flat block of seats.
 
@@ -18,7 +26,7 @@ The published prices in December 2026:
 | Team entry | **$4**/user/month, annual | **$1.99**/user/month, minimum 3, annual | **$24.95**/month for 10 seats, annual |
 | Top team plan | **$6**/user/month, annual | **$4.99**/user/month, minimum 3, annual | **$8.99**/user/month, annual |
 
-All figures are in US dollars and billed annually; the vendors' own pages are the source and every number was checked on **19 December 2026**.
+All figures are in US dollars and billed annually; the vendors' own pages are the source and every number was checked on **19 December 2026** and re-checked on <time datetime="2026-12-31">31 December 2026</time>. **Checked 2026-12-31.**
 
 ## One person: the cheapest is not the cheapest
 
@@ -112,9 +120,35 @@ Two details worth the price of reading:
 
 Prices change and vary by currency and region — 1Password lists CAD and EUR prices alongside the USD ones — so the vendors' own pages are the final word.
 
+## Frequently Asked Questions
+
+### Which password manager is cheapest for one person?
+
+**Bitwarden Premium at $1.65 a month ($19.80 a year)**, billed annually. **Proton Pass Plus** is $2.99 a month ($35.88 a year) on its 40% offer, with a $4.99 list price, and renews at $35.88. **1Password Individual** is $3.99 a month ($47.88 a year), with a $2.99 first-year offer for new direct customers. Bitwarden's free plan already covers unlimited passwords and devices.
+
+### How much is a family password manager for six people?
+
+**Bitwarden Families $3.99 a month ($47.88 a year) for six people**, or **Proton Pass Family $4.99 a month ($59.88 a year) for six**. **1Password Families** is $5.99 ($71.88; $4.49 first year) but includes only **five** people, so a household of six cannot fit on it.
+
+### Why is 1Password cheapest for a team of ten?
+
+Because its **Teams Starter Pack is a flat $24.95 a month for 10 seats**, billed yearly at **$299.40** (about $2.49 a seat). At ten users, **Bitwarden Teams** at $4 a user a month costs **$480** a year and **Proton Pass Professional** at $4.99 a user (minimum 3) costs **$598.80**. Up to 20 seats 1Password's block still wins ($898.20 against Bitwarden's $960); beyond 20 seats Bitwarden's per-seat price takes over.
+
+### What is the cheapest team plan for three people?
+
+**Proton Pass Essentials at $1.99 a user a month**, with a three-user minimum — **$71.64 a year**. Bitwarden Teams for three is $144 a year and Proton Pass Professional $179.64. 1Password's Starter Pack charges for 10 seats ($299.40) whether you use them or not.
+
+### Do any of them have a free plan?
+
+**Bitwarden** (unlimited passwords and devices, plus sharing with one other user) and **Proton Pass** (unlimited logins, unlimited devices and 10 hide-my-email aliases) both have free plans. **1Password has no free plan**; its trial is 14 days. Proton's Pass Basic is also free for 1 to 30 business users, limited to one device and one vault.
+
+### Do the headline prices last after the first year?
+
+Not always. 1Password's $2.99 Individual and $4.49 Families prices are **first-year promotions** for new customers signing up directly with annual billing; they renew at $3.99 and $5.99. Proton's Pass Plus card says it renews at the same $35.88 every 12 months while the offer runs. Budget on the regular prices for year two.
+
 ## Sources
 
-- Bitwarden, [Pricing](https://bitwarden.com/pricing/) — Premium $1.65/month, $19.80 billed annually, one account; Families $3.99/month, $47.88 billed annually, up to 6 users; Teams $4 per user per month billed annually; Enterprise $6 per user per month billed annually, including a free Families plan for all users; free plan always available; self-hosting on Enterprise; checked 19 December 2026.
-- 1Password, [Pricing and plans for Personal](https://1password.com/pricing/personal) — Individual $3.99/month billed yearly, promotional $2.99 for the first 12 months; Families $5.99/month billed yearly, promotional $4.49, includes 5 users; promotional pricing for new customers subscribing directly, first year with annual billing, not through app stores; checked 19 December 2026.
-- 1Password, [Pricing and plans for Business](https://1password.com/pricing/business) — Teams Starter Pack $24.95/month billed yearly for 10 users ($299.40 a year, $2.49 a user), up to 10 additional seats at $4.99 a seat a month; Business $8.99 per user a month ($107.88 a year), 1 user minimum; Business includes a free Families plan; 14-day trial; CAD and EUR prices also listed; checked 19 December 2026.
-- Proton, [Proton Pass pricing and plans](https://proton.me/pass/pricing) — Proton Free $0 with 10 aliases, unlimited logins and devices; Pass Plus $4.99 list, $2.99 on offer, billed $35.88 every 12 months (40% off); Pass Family $6.99 list, $4.99 on offer, billed $59.88 every 12 months, 6 users; Pass Basic free for 1 to 30 users, one device, one vault; Pass Essentials $1.99 per user a month (3 to 30 users), billed $23.88 every 12 months; Pass Professional $4.99 per user a month, minimum 3 users, billed $59.88 every 12 months, SSO, SCIM, SIEM; Workspace Standard $12.99 per user a month; checked 19 December 2026.
+- Bitwarden, [Pricing](https://bitwarden.com/pricing/) — Premium $1.65/month, $19.80 billed annually, one account; Families $3.99/month, $47.88 billed annually, up to 6 users; Teams $4 per user per month billed annually; Enterprise $6 per user per month billed annually, including a free Families plan for all users; free plan always available; self-hosting on Enterprise; checked 19 December 2026; re-checked 2026-12-31.
+- 1Password, [Pricing and plans for Personal](https://1password.com/pricing/personal) — Individual $3.99/month billed yearly, promotional $2.99 for the first 12 months; Families $5.99/month billed yearly, promotional $4.49, includes 5 users; promotional pricing for new customers subscribing directly, first year with annual billing, not through app stores; checked 19 December 2026; re-checked 2026-12-31.
+- 1Password, [Pricing and plans for Business](https://1password.com/pricing/business) — Teams Starter Pack $24.95/month billed yearly for 10 users ($299.40 a year, $2.49 a user), up to 10 additional seats at $4.99 a seat a month; Business $8.99 per user a month ($107.88 a year), 1 user minimum; Business includes a free Families plan; 14-day trial; CAD and EUR prices also listed; checked 19 December 2026; re-checked 2026-12-31.
+- Proton, [Proton Pass pricing and plans](https://proton.me/pass/pricing) — Proton Free $0 with 10 aliases, unlimited logins and devices; Pass Plus $4.99 list, $2.99 on offer, billed $35.88 every 12 months (40% off); Pass Family $6.99 list, $4.99 on offer, billed $59.88 every 12 months, 6 users; Pass Basic free for 1 to 30 users, one device, one vault; Pass Essentials $1.99 per user a month (3 to 30 users), billed $23.88 every 12 months; Pass Professional $4.99 per user a month, minimum 3 users, billed $59.88 every 12 months, SSO, SCIM, SIEM; Workspace Standard $12.99 per user a month; checked 19 December 2026; re-checked 2026-12-31.
