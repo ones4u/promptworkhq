@@ -8,6 +8,12 @@ date: 2026-12-17
 tags: ai coding, developer tools, pricing
 ---
 
+## Quick Summary (TL;DR)
+
+- **Claude Code is not on Claude's free plan: the entry point is Claude Pro at $20 a month ($17 a month billed annually, $200 upfront), and the ladder runs to Max $100 and Ultra $200.** Pro gives 1× usage every 5 hours and every week, Max 5× Pro, and Ultra 10× weekly with no 5-hour limit for verified accounts; Max now includes $100 a month of API credits and Ultra $200 a month.
+- **Codex is spread across every ChatGPT tier from free to $500 a month, but the useful part starts at Plus ($20): Free and Go ($8) include only "limited" Codex on desktop and do not include Codex Cloud.** On Plus, local messages per 5 hours run from 17–180 depending on the model (GPT-6.2 Sol) to 350–3,000 on the cheap GPT-6 Luna; Pro starts at $100.
+- **Gemini CLI has the most generous free tier: 1,000 requests a day on a personal Google account, 1,500 on Google AI Pro ($19.99) and 2,000 on AI Ultra ($99.99 or $199.99); Google AI Plus is not supported.** At API rates the mid-tier models (Claude Sonnet 5.5, GPT-6.2 Sol, Gemini 4 Neon) sit at $2–$3 per million input tokens and $10–$15 output, and the worked 54.6-million-token month costs $32–$43 at 80% cached input. Checked 17 December 2026; plan prices re-checked against Anthropic's pricing page and Gemini CLI's quota documentation on 31 December 2026.
+
 The three big agentic coding tools are sold in three different shapes. **Claude Code** comes inside a Claude subscription that starts at $20. **OpenAI Codex** is spread across every ChatGPT tier, from free to $500 a month. **Gemini CLI** has the most generous free tier in the market — 1,000 requests a day — and never asks for a card until you want more.
 
 That makes "which is cheaper" a question about your usage pattern rather than a comparison of list prices. Below are the published numbers for December 2026, then the same month of work priced three ways.
@@ -109,6 +115,36 @@ Two practical notes. Claude's Max and Ultra tiers now include monthly API credit
 ## What this guide is not
 
 It does not compare code quality, which changes month to month and is not a pricing question. It does not quote every model or every regional price, and prices are before tax. Both Anthropic and OpenAI also sell discounts, credits and annual terms that change the arithmetic; the figures here are the published list prices on 17 December 2026.
+
+## Frequently Asked Questions
+
+### How much does Claude Code cost?
+
+Claude Code is included in **Claude Pro at $20 a month** ($17 a month billed annually, $200 upfront), **Max at $100 a month** and **Ultra at $200 a month** — it is **not** on the free plan. Max gives 5× Pro usage every 5 hours and every week plus $100 a month in API credits; Ultra has no 5-hour limit for verified accounts, 10× Pro weekly usage and $200 a month in API credits. Team seats are $25 a seat monthly ($20 annual) for standard and $125 ($100 annual) for premium.
+
+### Is Claude Code free?
+
+No. Claude Code appears on Pro and above and on every Team and Enterprise seat; the free Claude plan does not include it. If you want to try agentic coding on Claude, the floor is **$20 a month** — or $17 a month paid annually.
+
+### How much is OpenAI Codex?
+
+Codex is included across ChatGPT tiers: **Free** and **Go ($8 a month)** include "limited" Codex on desktop but **not Codex Cloud**; **Plus ($20)** includes Codex on web, CLI, IDE and iOS plus Codex Cloud; **Pro** starts at **$100 a month** ($100, $200 or $500 tiers); **Business** is $25 a user a month ($20 annual, 2+ users). On Plus, local messages per 5 hours range from 17–180 for GPT-6.2 Sol to 350–3,000 for GPT-6 Luna.
+
+### How many requests does Gemini CLI give for free?
+
+Signing in with a personal Google account gives **1,000 model requests per user per day** across the Gemini model family. **Google AI Pro ($19.99)** raises that to **1,500 a day** and **AI Ultra ($99.99 or $199.99)** to **2,000 a day**. An unpaid Gemini API key is a smaller allowance: **250 requests a day, Flash models only**. Google AI Plus ($4.99) is not supported by Gemini CLI.
+
+### What are the API token prices for the three tools?
+
+Standard rates per million tokens: **Claude Haiku 5.5 $0.10 input / $0.50 output**, **Claude Sonnet 5.5 $2 / $10**, **Claude Opus 5.5 $4 / $20**; **GPT-6.1 Terra $1 / $5**, **GPT-6.2 Sol $2 / $10**, **GPT-6.3 Astra $8 / $40**; **Gemini 4 Hydrogen $1.50 / $7.50**, **Gemini 4 Neon $3 / $15**, **Gemini 4 Carbon $4 / $20**. Cached input is a tenth of the input rate for most models.
+
+### What does a month of agentic coding cost on API rates?
+
+For 40 agent turns a day over 22 days, at 60,000 input and 2,000 output tokens per turn (52.8 million input and 1.76 million output tokens), with 80% of input cached: **GPT-6.1 Terra $21.47**, **Gemini 4 Hydrogen $32.21**, **Claude Sonnet 5.5 $42.94**, **GPT-6.2 Sol $42.94**, **Claude Opus 5.5 $85.89**, **Gemini 4 Carbon $85.89** and **GPT-6.3 Astra $171.78**. Uncached, Claude Sonnet 5.5 and GPT-6.2 Sol are $123.20 for the month.
+
+### Which is best for a team?
+
+Claude Team ($25 a seat monthly, $20 annual, or $125/$100 premium), ChatGPT Business ($25 a user monthly, $20 annual) and Gemini Code Assist through Google Workspace (Standard 1,500 requests a day, Enterprise 2,000) all add central billing, admin and SSO-style controls. For automation and headless runs, an API key on any vendor at the rates above is the cheapest sensible route.
 
 ## Sources
 
