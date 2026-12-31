@@ -6,6 +6,12 @@ date: 2026-12-16
 tags: ai tools, subscriptions, budget
 ---
 
+## Quick Summary (TL;DR)
+
+- **ChatGPT Go costs $8 a month ($96 a year), half of Plus at $20 a month ($240 a year), and removes the four free-plan limits most people hit: uploads, memory, voice (including voice with video) and a doubled 54K context window (256K on reasoning models the same as Plus).** It also adds scheduled tasks and shared plugins. The free plan stays $0.
+- **What Go does not give you is anything on the current top models: GPT-6.3 and the 6.2/6.1 families, full deep research, image generation with Thinking, Codex beyond a limited allowance, Dots, Sites and interactive tables and charts are Plus only — and OpenAI says Go "may include ads", while Plus carries no such note.**
+- **The $144 a year difference is only worth it if you would otherwise use Plus.** If you mostly ask short questions and rarely upload, the free plan covers it; if you pay $8 for Go and a second $20 subscription for coding, consolidating into Plus at $240 is cheaper than $96 + $240. Pro starts at $100 a month. Checked 17 December 2026; prices and the Free/Go/Plus comparison re-checked on chatgpt.com/pricing on 31 December 2026: Free $0, Go $8, Plus $20, Pro from $100.
+
 ChatGPT Go is the tier most people skip past. It costs $8 a month, less than half of Plus, and the plan page describes it in four short bullets that make it sound like the free plan with a longer memory. The vendor's own comparison table says more: Go closes most of the annoying gaps in the free version, and stops short of the models that Plus exists to sell.
 
 Prices and features below are from OpenAI's ChatGPT pricing page on **17 December 2026**, in US dollars before tax.
@@ -78,7 +84,34 @@ One caveat on picking Go: treat the ad note as real. For a paid plan, advertisin
 
 OpenAI does not publish message counts for any tier, so "expanded" and "limited" cannot be converted into a number of questions per day. We have not measured how often Go's limits are actually reached, and the model line-up changes frequently enough that the specific model names here may be superseded within months. Check the pricing page before subscribing.
 
-## Sources
+## Frequently Asked Questions
+
+### How much does ChatGPT Go cost?
+
+**$8 a month ($96 a year) in the US**, against **$20 a month ($240 a year) for Plus**, $0 for Free and Pro from $100 a month. Prices are in US dollars before tax; there is no annual plan for Go or Plus, and pricing is localised in some markets (the UK App Store listed Go at £6.99 and Plus at £19.99 in December 2026).
+
+### Is ChatGPT Go worth $8 a month?
+
+If you use ChatGPT daily for documents, photos, voice on the phone and long threads, yes: Go lifts the free plan's limits on uploads, memory and voice peers and doubles the instant-model context window to 54K. If you mostly ask short questions and rarely upload anything, the free plan still covers it and the $8 buys little.
+
+### What does ChatGPT Go not include?
+
+Advanced reasoning models (GPT-6.3 and the 6.2/6.1 families), full deep research, image generation with Thinking, Codex beyond a limited allowance, Dots (the proactive assistant), Sites and interactive tables and charts — all Plus only. Go also "may include ads", which Plus does not.
+
+### Does ChatGPT Go have ads?
+
+OpenAI's comparison table says Go "may include ads" while Free shows "None shown" and Plus carries no such note. If ads in a paid product would bother you, the $12 a month difference to Plus buys an ad-free interface as well as better models.
+
+### How much does ChatGPT Plus cost, and what is the difference?
+
+Plus is **$20 a month ($240 a year)**. For the extra $12 a month over Go you get the advanced reasoning models (GPT-6.3 and the 6.2/6.1 families), expanded deep research, image generation with Thinking, Codex beyond the limited allowance, Dots, Sites and interactive tables and charts — and no ad note.
+
+### Is there a ChatGPT Pro plan?
+
+Yes, **Pro from $100 a month**, aimed at people running agentic work all day and hitting limits regularly. It sits above Plus with more usage and the most capable models.
+
+## Sources (re-checked 2026-12-31)
 
 - OpenAI, [ChatGPT pricing](https://openai.com/chatgpt/pricing/) — plan prices, the Free/Go/Plus/Pro feature comparison, context windows, the ad note on Go, checked 17 December 2026.
 - OpenAI, [How your data is used to improve model performance](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance) — the training opt-out referred to on the plan page.
+- OpenAI, [ChatGPT pricing](https://chatgpt.com/pricing/) — re-checked 31 December 2026: Free $0, Go $8/month ("may include ads"), Plus $20/month, Pro from $100/month; Go adds more messages with tools, more uploads, more image creation, more voice chats and longer memory; Plus adds advanced reasoning models with GPT-6.3, Dots, expanded messages and uploads, expanded deep research, expanded memory and context, expanded projects and scheduled tasks, expanded Codex access, agentic actions and voice with live video; checked 2026-12-31.
