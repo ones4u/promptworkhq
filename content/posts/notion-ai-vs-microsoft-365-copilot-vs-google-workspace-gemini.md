@@ -99,7 +99,7 @@ Heavy AI use. Notion meters agents and model choice with credits; Microsoft char
 
 ## What we did not verify
 
-We have not used any of these plans side by side, have not measured response quality, and cannot say how far 1,500 Notion credits or a Copilot Credit budget goes in real work. The vendors use three different limit models — Notion credits, Microsoft usage-based credits, Google compute-based limits — so a like-for-like usage comparison is not possible from published pages. Notion's monthly-billing rates ($12 Plus, $24 Business) come from third-party checks of Notion's pricing page in December 2026 rather than the annual-billing figures Notion prints first. Prices exclude tax and vary by country; enterprise prices are quoted per contract.
+We have not used any of these plans side by side, have not measured response quality, and cannot say how far 1,500 Notion credits or a Copilot Credit budget goes in real work. The vendors use three different limit models — Notion credits, Microsoft usage-based credits, Google compute-based limits — so a like-for-like usage comparison is not possible from published pages. Notion's monthly-billing rates ($12 Plus, $24 Business) come from third-party checks of Notion's pricing page in December 2026 rather than the annual-billing figures Notion prints first. Prices exclude tax and vary by country; enterprise prices are quoted per contract. For the model costs behind these credits, see our [LLM API pricing per million tokens](/blog/llm-api-pricing-cost-per-million-tokens-december-2026/) and [open-weight LLM API pricing](/blog/open-weight-llm-api-pricing-december-2026-groq-cerebras-sambanova-together-fireworks-deepinfra/).
 
 ## Sources
 
