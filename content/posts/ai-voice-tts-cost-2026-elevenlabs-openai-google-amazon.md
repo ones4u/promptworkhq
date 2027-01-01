@@ -8,13 +8,19 @@ date: 2026-12-17
 tags: AI tools, voice, SaaS pricing
 ---
 
+## Quick Summary (TL;DR)
+
+- **At about 900 characters a minute (150 words), 1 million characters is roughly 18.5 hours of speech — so the per-million list prices become a price per hour: about $0.22 an hour on Amazon Polly Standard, Google Cloud WaveNet and Standard ($4 per million), $0.81–$1.62 on OpenAI `tts-1` and Polly Neural and the $30 engines, and about $10–$11 an hour on ElevenLabs Creator and Pro.** The spread between the cheapest and dearest route is roughly 40×.
+- **ElevenLabs remains the premium option and the one that sells a voice rather than synthesis: Free $0 (10,000 credits), Starter $6 (30,000), Creator $22 (121,000), Pro $99 (600,000), Scale $299 (1.8 million), Business $990 (6 million), one credit per character (half a credit on Turbo, Flash and v3 Conversational), with unused credits rolling over for up to two months.** The commercial licence starts at Starter; professional voice cloning starts at Creator.
+- **OpenAI's speech models `tts-1`, `tts-1-hd` and `gpt-4o-mini-tts` shut down on 6 January 2027 — four days after this re-check — and the replacement, `gpt-realtime-2.1-mini`, is not supported on the `/v1/audio/speech` endpoint.** Google Cloud Chirp 3 HD and Amazon Polly Generative are the direct per-character alternatives at $30 per million characters, with free tiers; checked at the vendors on 2 January 2027. **Checked 2027-01-02.**
+
 Text-to-speech is sold in at least four different units. ElevenLabs sells subscription credits at one credit per character. Google Cloud and Amazon Polly bill per million characters through an API. OpenAI used to do the same and now bills tokens. And a voice agent is priced per minute, because the audio is generated live and never stored.
 
 That makes the sticker prices incomparable, so here is the conversion that matters. **At about 900 characters a minute — 150 words, a normal narration pace — 100,000 characters is roughly 1 hour 51 minutes of finished audio, and a million characters is about 18.5 hours.** With that, everything below becomes a price per hour of speech.
 
 One structural fact changes the market this month: **OpenAI's speech models shut down on 6 January 2027.** Anyone running `tts-1`, `tts-1-hd` or `gpt-4o-mini-tts` in a product has a few weeks to move, and the replacement is not a drop-in.
 
-Figures are list prices in US dollars before tax, read from each vendor's own pages on **17 December 2026**.
+Figures are list prices in US dollars before tax, read from each vendor's own pages on **17 December 2026** and re-checked on **2 January 2027**.
 
 ## The price per million characters
 
@@ -52,7 +58,7 @@ Four rules govern the bill:
 - **Unused credits roll over for up to two months**, capped at three times your monthly allowance — a real advantage over the cloud vendors, where unused characters simply vanish.
 - **The commercial licence starts at Starter ($6).** The Free plan is non-commercial, which rules it out for anything published. Professional voice cloning starts at Creator.
 
-At the Creator price a million characters costs about $181, which is more than ten times Polly's Neural engine. What you are buying at that price is a clone of a specific voice and the right to use it commercially; if all you need is a clear, neutral read of a script, you are overpaying by an order of magnitude.
+At the Creator price a million characters costs about $181, which is more than ten times Polly's Neural engine. What you are buying at that price is a clone of a specific voice and the right to use it commercially; if all you need is a clear, neutral read of a script, you are overpaying by an order of magnitude. For where the same voices are used in AI podcast tools, see our guide to [AI podcast tools](/blog/ai-podcast-tools-pricing-december-2026-riverside-podcastle-alitu-adobe-podcast-zencastr/) and for dubbing, [AI dubbing cost 2026](/blog/ai-dubbing-cost-2026-rask-maestra-dubverse-elevenlabs/).
 
 ## OpenAI: the speech endpoint closes on 6 January 2027
 
@@ -62,7 +68,7 @@ All three were deprecated on 1 October 2026 and shut down on **6 January 2027**.
 
 That is the part to plan around. A Realtime model streams audio in a session over WebRTC, WebSocket or SIP; it does not take a block of text and return an MP3. Pipelines that batch-narrate articles, generate podcast segments or pre-render IVR prompts need a different vendor or a different architecture, and a realtime model may need prompting to read text verbatim rather than respond to it.
 
-For anyone staying with OpenAI, the cost becomes token-metered and therefore harder to forecast: it depends on how long the audio runs, not on how many characters you sent.
+For anyone staying with OpenAI, the cost becomes token-metered and therefore harder to forecast: it depends on how long the audio runs, not on how many characters you sent. If you need a voice agent rather than pre-recorded audio, the per-minute pricing is in our guide to [AI phone agents](/blog/ai-phone-agents-cost-vapi-retell-bland-2026/); if you are choosing a video generator to go with the voice track, see [AI video generation cost](/blog/ai-video-generation-cost-veo-runway-kling-2026/).
 
 ## Google Cloud: three engines, three prices
 
@@ -123,12 +129,38 @@ The same book costs **$8.64 on Polly Neural and about $99 on ElevenLabs** — el
 
 ## What this guide is not
 
-It is not a listening test: the engines differ most in prosody, pronunciation of names and handling of long sentences, and no price table shows that. It does not include the realtime and conversational APIs as line items, or the resellers that wrap these engines into studio tools. And it does not cover speech-to-text, which is billed differently again.
+It is not a listening test: the engines differ most in prosody, pronunciation of names and handling of long sentences, and no price table shows that. It does not include the realtime and conversational APIs as line items, or the resellers that wrap these engines into studio tools. And it does not cover speech-to-text ([AI transcription cost](/blog/ai-transcription-cost-2026-assemblyai-deepgram-google-openai/)), which is billed differently again; for a talking-head video add an avatar, priced in [AI avatar video cost](/blog/ai-avatar-video-cost-heygen-synthesia-2026/).
+
+## Frequently Asked Questions
+
+### How much does AI text-to-speech cost per hour of audio?
+
+At about 900 characters a minute — 150 words — 1 million characters is roughly **18.5 hours** of speech. On that basis Amazon Polly Standard and Google Cloud WaveNet cost about **$0.22 an hour**, OpenAI `tts-1` about **$0.81**, Polly Neural **$0.86**, Polly Generative and Google Chirp 3 HD **$1.62**, and ElevenLabs Creator and Pro about **$10–$11 an hour**.
+
+### Which AI voice provider is cheapest?
+
+For straight narration, **Amazon Polly Standard and Google Cloud WaveNet at $4 per million characters** (about $0.22 an hour) are the floor — and both include generous free monthly characters (Polly 5 million Standard, Google 4 million WaveNet). The $30-per-million engines (Chirp 3 HD, Polly Generative, OpenAI `tts-1-hd`) cost about $1.62 an hour; ElevenLabs is the most expensive at roughly 40× the floor.
+
+### What happens to OpenAI's text-to-speech on 6 January 2027?
+
+`tts-1`, `tts-1-hd` and `gpt-4o-mini-tts` **shut down on 6 January 2027**. OpenAI points developers to **`gpt-realtime-2.1-mini`** through the Realtime API, but says it is not supported on `/v1/audio/speech` — so batch pipelines need another vendor or another architecture, and OpenAI's cost becomes token-metered.
+
+### How much does ElevenLabs cost?
+
+Free $0 for 10,000 credits; **Starter $6** for 30,000; **Creator $22** for 121,000; **Pro $99** for 600,000; **Scale $299** for 1.8 million; **Business $990** for 6 million; Enterprise by quote. Annual billing is ten months' price. One credit is normally one character (half a credit on Turbo, Flash and v3 Conversational), and unused credits roll over for up to two months.
+
+### What are the free tiers?
+
+Polly Standard 5 million characters a month (first 12 months for the paid engines: Neural 1 million, Generative 100,000, Long-Form 500,000); Google Cloud WaveNet 4 million characters a month, Chirp 3 HD 1 million; ElevenLabs Free 10,000 credits a month, non-commercial; OpenAI's per-character models have no free tier.
+
+### How many characters are in an hour of speech?
+
+About **54,000 characters** at 900 characters a minute (150 words a minute). AWS's own example uses a slower pace: it puts 1 million characters at about **23 hours 8 minutes** — about 720 characters a minute — which lowers every per-hour figure by roughly a quarter.
 
 ## Sources
 
-- ElevenLabs, [Pricing](https://elevenlabs.io/pricing) — Free 10,000 credits, Starter $6 for 30,000, Creator $22 for 121,000, Pro $99 for 600,000, Scale $299 for 1.8 million, Business $990 for 6 million; annual billing at ten months' price; one credit per character, half a credit on Turbo, Flash and v3 Conversational; extra minutes $0.17 to $0.20; rollover up to two months capped at three times the allowance; commercial licence from Starter; professional voice cloning from Creator, checked 17 December 2026.
-- OpenAI, [Text to speech guide](https://developers.openai.com/api/docs/guides/text-to-speech) — "The `tts-1`, `tts-1-hd`, and `gpt-4o-mini-tts` models are deprecated and will shut down on January 6, 2027. Migrate to `gpt-realtime-2.1-mini` using the Realtime API", and that the replacement is not supported on `/v1/audio/speech`, checked 17 December 2026.
-- OpenAI, [API pricing](https://developers.openai.com/api/docs/pricing) — `tts-1` $15 per million characters, `tts-1-hd` $30, `gpt-4o-mini-tts` $0.60 per million text tokens and $12 per million audio tokens, checked 17 December 2026.
-- Google Cloud, [Text-to-Speech pricing](https://cloud.google.com/text-to-speech/pricing) — Chirp 3 HD $30 per million characters with 1 million free each month, Instant custom voice $60, WaveNet $4 with 4 million free; characters including spaces and SSML are billed, checked 17 December 2026.
-- Amazon Web Services, [Amazon Polly pricing](https://aws.amazon.com/polly/pricing/) — Standard $4, Neural $16, Generative $30, Long-Form $100 per million characters; free tiers of 5 million, 1 million, 100,000 and 500,000 characters; caching and replay at no extra cost; 1 million characters about 23 hours 8 minutes, checked 17 December 2026.
+- ElevenLabs, [Pricing](https://elevenlabs.io/pricing) — Free 10,000 credits, Starter $6 for 30,000, Creator $22 for 121,000, Pro $99 for 600,000, Scale $299 for 1.8 million, Business $990 for 6 million; annual billing at ten months' price; one credit per character, half a credit on Turbo, Flash and v3 Conversational; extra minutes $0.17 to $0.20; rollover up to two months capped at three times the allowance; commercial licence from Starter; professional voice cloning from Creator, checked 2 January 2027.
+- OpenAI, [Text to speech guide](https://developers.openai.com/api/docs/guides/text-to-speech) — "The `tts-1`, `tts-1-hd`, and `gpt-4o-mini-tts` models are deprecated and will shut down on January 6, 2027. Migrate to `gpt-realtime-2.1-mini` using the Realtime API", and that the replacement is not supported on `/v1/audio/speech`, checked 2 January 2027.
+- OpenAI, [API pricing](https://developers.openai.com/api/docs/pricing) — `tts-1` $15 per million characters, `tts-1-hd` $30, `gpt-4o-mini-tts` $0.60 per million text tokens and $12 per million audio tokens, checked 2 January 2027.
+- Google Cloud, [Text-to-Speech pricing](https://cloud.google.com/text-to-speech/pricing) — Chirp 3 HD $30 per million characters with 1 million free each month, Instant custom voice $60, WaveNet $4 with 4 million free; characters including spaces and SSML are billed, checked 2 January 2027.
+- Amazon Web Services, [Amazon Polly pricing](https://aws.amazon.com/polly/pricing/) — Standard $4, Neural $16, Generative $30, Long-Form $100 per million characters; free tiers of 5 million, 1 million, 100,000 and 500,000 characters; caching and replay at no extra cost; 1 million characters about 23 hours 8 minutes, checked 2 January 2027.
