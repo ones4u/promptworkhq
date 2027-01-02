@@ -2,6 +2,8 @@
 title: "AI video clipping in December 2026: OpusClip from $2.90 an hour, Descript from $0.80 — the 5-hour crossover and the AI credits that decide the real bill"
 description: "OpusClip charges 1 credit per minute of source video; Descript charges media hours to import footage and AI credits to edit it. For 20 hours of video a month, OpusClip Pro comes to $696 a year billed annually and Descript Creator to $288 — but Descript's AI credits are a variable the pricing page does not quantify. Full plan tables, cost per source hour from 5 to 40 hours, and where the two flip."
 slug: ai-video-clipping-cost-descript-opusclip-2026
+seo_title: "AI video clipping 2027: OpusClip vs Descript"
+seo_desc: "OpusClip $2.90 a source hour against Descript $0.80: credits, media hours and the 5-hour crossover — prices re-checked 2 January 2027."
 date: 2026-12-18
 tags: AI tools, SaaS pricing, video editing, opusclip, descript
 ---
@@ -10,7 +12,13 @@ Two tools dominate the job of turning long videos into short clips, and they met
 
 For a monthly workload of **20 hours of source video (1,200 minutes)**, the sticker arithmetic puts Descript at **$288 a year** (Creator, billed annually) and OpusClip at **$696 a year** (four Pro packs, billed annually) — but the two meters are not measuring the same thing, and the extra AI credits Descript's clipping consumes are not priced on its plan table.
 
-All prices below are the list prices on **descript.com/pricing** and **opus.pro/pricing**, read on **18 December 2026**, in US dollars before tax. Credit rules come from OpusClip's help article "How Do Credits Work?" on the same date. For the models that generate footage from scratch, see our guides to [AI video generation](/blog/ai-video-generation-cost-veo-runway-kling-2026/) and [AI avatar video](/blog/ai-avatar-video-cost-heygen-synthesia-2026/); for turning speech into text, see [AI transcription costs](/blog/ai-transcription-cost-2026-assemblyai-deepgram-google-openai/).
+All prices below are the list prices on **descript.com/pricing** and **opus.pro/pricing**, read on **18 December 2026** and re-checked on **2 January 2027**, in US dollars before tax. Credit rules come from OpusClip's help article "How Do Credits Work?" on the same date. For the models that generate footage from scratch, see our guides to [AI video generation](/blog/ai-video-generation-cost-veo-runway-kling-2026/) and [AI avatar video](/blog/ai-avatar-video-cost-heygen-synthesia-2026/); for turning speech into text, see [AI transcription costs](/blog/ai-transcription-cost-2026-assemblyai-deepgram-google-openai/).
+
+## Quick Summary (TL;DR)
+
+- **OpusClip costs $2.90 per source hour on its annual Pro plan ($29 a month or $174 a year for 3,600 credits — 1 credit per minute of original video); Descript Creator costs $0.80 per source hour for media alone ($24 a month billed annually, 30 media hours and 800 AI credits).** At 20 hours of source video a month, OpusClip Pro (four packs) is **$696 a year** and Descript Creator **$288 a year**.
+- **The two meters are not the same thing.** OpusClip's credit pays for the clipping itself and the clips come out; Descript's 30 hours only bring the footage in, and **Create Clips and Underlord then spend AI credits** (800 a month on Creator) whose rate per clip Descript does not publish. Descript's $0.80 is a floor, not a final price.
+- **At 5 hours a month OpusClip is cheaper ($174 a year against $192 for Descript Hobbyist); from 10 hours up Descript is cheaper.** All plan prices, credit rules and the crossover table were re-checked on **2 January 2027**: Descript Hobbyist $16/$24, Creator $24/$35, Business $50/$65 (annual/monthly), OpusClip Free 60 credits, Starter $15, Pro $29 or $174 a year — unchanged. **Checked 2027-01-02.**
 
 ## OpusClip: one credit per minute of source
 
@@ -111,12 +119,40 @@ They are not the same product. Choose on the job:
 - **Volume clipping of long uploads with a small budget:** OpusClip Pro annual — one $174 pack covers 60 hours a year (5 hours a month); if you have four times that, four packs at $696 a year is still the clear, fully metered clipping price, whereas Descript's may need top-ups.
 - **A five-person team:** Descript Business is $50 per editor annual — and each editor gets their own 40 media hours, so five seats is 200 hours, not one pooled 40.
 
+For the next step — dubbing clips or turning them into ads — see our guides to [AI dubbing cost](/blog/ai-dubbing-cost-2026-rask-maestra-dubverse-elevenlabs/) and [AI UGC video ad pricing](/blog/ai-ugc-video-ad-pricing-december-2026-creatify-makeugc-joggai-topview-arcads/).
+
+## Frequently Asked Questions
+
+### How much does OpusClip cost in 2027?
+
+Free is 60 credits a month; **Starter is $15 a month (monthly only, 150 credits)**; **Pro is $29 a month or $174 a year for 3,600 credits over 12 months**, with a team workspace for 2 seats, 2 brand kits, a scheduler and API/MCP access. Business is custom. One credit buys one minute of source video, so Pro annual works out at $2.90 per source hour.
+
+### How much does Descript cost?
+
+Per editor: **Hobbyist $16 a month billed annually ($24 monthly)** for 10 media hours and 400 AI credits; **Creator $24 ($35)** for 30 media hours and 800 AI credits; **Business $50 ($65)** for 40 media hours and 1,500 AI credits. Free gives 1 media hour and 100 AI credits one-time. Annual billing saves up to 35%.
+
+### Which is cheaper for 20 hours of video a month?
+
+**Descript Creator at $288 a year** against **OpusClip Pro at $696 a year** for four annual packs (1,200 credits a month) — less than half, at $0.80 against $2.90 per source hour. The caveat: Descript's AI credits (800 a month on Creator) are what pay for Create Clips and Underlord, and top-ups may be needed; OpusClip's $696 is fully metered clipping.
+
+### At what volume does OpusClip become the cheaper choice?
+
+At **5 hours a month or less**: one $174 annual OpusClip Pro pack covers 60 hours a year, while Descript's cheapest paid plan (Hobbyist) is $192 a year for 10 hours a month. At 10 hours a month Descript Hobbyist at $192 beats two OpusClip packs at $348; at 40 hours Descript Business at $600 beats eight packs at $1,392.
+
+### How does OpusClip count credits?
+
+**One credit per minute of the original video imported** — a 30-minute video uses 30 credits. Videos shorter than a minute round up to the next minute; partial minutes on longer videos round down. Monthly credits expire after 60 days and annual credits last 12 months.
+
+### Do the annual prices include everything?
+
+No. OpusClip Pro annual includes 3,600 credits over 12 months, 2 seats and the Pro features, but extra credits are top-ups. Descript's plans include media hours and AI credits per editor, but Descript does not publish how many AI credits a clip consumes, and the top-up prices are not on its pricing page.
+
 ## What we did not verify
 
-Prices and rules are as published on **18 December 2026**, in US dollars before tax. We have not processed 20 hours of video on either service. Descript's **AI-credit consumption per clipped hour is not published**, so its figures in this article are a floor (media hours only) plus a caveat: the 800 AI credits on Creator may or may not cover clipping 20 hours of footage, and the top-up prices are not on the pricing page. OpusClip's "credits per source minute" rule comes from its help centre, not the pricing page, and its X-posting charge (3 credits per post per account) is extra to the source-minute cost. Neither page states whether VAT is included.
+Prices and rules are as published on **18 December 2026** and re-checked on **2 January 2027**, in US dollars before tax — every plan price on both pages was unchanged at the re-check. We have not processed 20 hours of video on either service. Descript's **AI-credit consumption per clipped hour is not published**, so its figures in this article are a floor (media hours only) plus a caveat: the 800 AI credits on Creator may or may not cover clipping 20 hours of footage, and the top-up prices are not on the pricing page. OpusClip's "credits per source minute" rule comes from its help centre, not the pricing page, and its X-posting charge (3 credits per post per account) is extra to the source-minute cost. Neither page states whether VAT is included.
 
 ## Sources
 
-- Descript, [Pricing](https://www.descript.com/pricing) — Free (60 media minutes, 100 AI credits one-time), Hobbyist $16 annual / $24 monthly (10 media hours, 400 AI credits), Creator $24 / $35 (30 media hours, 800 AI credits, 4K export, top-ups), Business $50 / $65 (40 media hours, 1,500 AI credits, up to 5 people billed separately), Enterprise custom; per-editor media minutes and AI credits definitions; AI credits cover Underlord, Studio Sound, Green Screen, Eye Contact and AI-generated media and avatars; 25-language transcription; watermark-free 1080p export from Hobbyist; annual billing saves up to 35%, checked 18 December 2026.
-- OpusClip, [Pricing](https://www.opus.pro/pricing) — Free 60 credits a month (watermark, no editing, 3-day export, up to 1080p), Starter $15/month monthly only (150 credits a month), Pro $29/month or $174 billed annually with 3,600 credits over 12 months and $14.50/month effective (team workspace with 2 seats, 2 brand kits, multiple proportions, scheduler, API/MCP, top-ups), Business custom; annual saves up to 50%; Starter features (Virality Score, 20+ language animated captions, auto-posting), checked 18 December 2026.
-- OpusClip Help Center, [How Do Credits Work?](https://help.opus.pro/docs/article/how-are-credits-consumed) — 1 credit per minute of original video imported (30-minute video = 30 credits), sub-minute videos rounded up, partial minutes on longer videos rounded down, Processing timeframe slider, X posts at 3 credits per clip per X account, Starter 150 credits/month, Pro 300 credits/month per pack, Max 1,500 per month per pack, monthly credits expire after 60 days, yearly credits valid 12 months and delivered upfront, packs and refresh mechanics, checked 18 December 2026.
+- Descript, [Pricing](https://www.descript.com/pricing) — Free (60 media minutes, 100 AI credits one-time), Hobbyist $16 annual / $24 monthly (10 media hours, 400 AI credits), Creator $24 / $35 (30 media hours, 800 AI credits, 4K export, top-ups), Business $50 / $65 (40 media hours, 1,500 AI credits, up to 5 people billed separately), Enterprise custom; per-editor media minutes and AI credits definitions; AI credits cover Underlord, Studio Sound, Green Screen, Eye Contact and AI-generated media and avatars; 25-language transcription; watermark-free 1080p export from Hobbyist; annual billing saves up to 35%, checked 2 January 2027.
+- OpusClip, [Pricing](https://www.opus.pro/pricing) — Free 60 credits a month (watermark, no editing, 3-day export, up to 1080p), Starter $15/month monthly only (150 credits a month), Pro $29/month or $174 billed annually with 3,600 credits over 12 months and $14.50/month effective (team workspace with 2 seats, 2 brand kits, multiple proportions, scheduler, API/MCP, top-ups), Business custom; annual saves up to 50%; Starter features (Virality Score, 20+ language animated captions, auto-posting), checked 2 January 2027.
+- OpusClip Help Center, [How Do Credits Work?](https://help.opus.pro/docs/article/how-are-credits-consumed) — 1 credit per minute of original video imported (30-minute video = 30 credits), sub-minute videos rounded up, partial minutes on longer videos rounded down, Processing timeframe slider, X posts at 3 credits per clip per X account, Starter 150 credits/month, Pro 300 credits/month per pack, Max 1,500 per month per pack, monthly credits expire after 60 days, yearly credits valid 12 months and delivered upfront, packs and refresh mechanics, checked 2 January 2027.
